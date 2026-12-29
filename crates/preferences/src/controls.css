@@ -1,0 +1,50 @@
+/* GtkComboBox menus may live in a separate popup window. */
+combobox, combobox box, combobox cellview, combobox arrow,
+combobox button label, combobox button image, menu menuitem label, menu menuitem cellview {
+    color: inherit;
+    text-shadow: none;
+    -gtk-icon-shadow: none;
+}
+combobox button, combobox entry, combobox button:backdrop, combobox entry:backdrop {
+    background: ROW;
+    color: TEXT;
+    border: 1px solid LINE;
+    border-radius: 12px;
+    box-shadow: none;
+    text-shadow: none;
+    outline: none;
+    padding: 5px 10px;
+}
+combobox button:hover, combobox button:checked, combobox button:active {
+    background: HOVER;
+    color: TEXT;
+}
+combobox button:focus, combobox entry:focus {
+    border-color: ACCENT;
+}
+combobox button:disabled, combobox entry:disabled, menu menuitem:disabled {
+    color: MUTED;
+    background: ROW;
+}
+menu, menu:backdrop, window.popup menu, combobox window.popup menu {
+    background: PANEL;
+    border: 1px solid LINE;
+    border-radius: 14px;
+    box-shadow: none;
+    padding: 5px;
+    color: TEXT;
+}
+menu menuitem, menu menuitem:backdrop {
+    background: ROW;
+    color: TEXT;
+    border: none;
+    border-radius: 9px;
+    padding: 6px 10px;
+    text-shadow: none;
+    box-shadow: none;
+}
+menu menuitem:hover, menu menuitem:active, menu menuitem:focus {
+    background: HOVER;
+    color: TEXT;
+}
+menu separator { background: LINE; min-height: 1px; }

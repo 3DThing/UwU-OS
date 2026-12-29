@@ -1,0 +1,221 @@
+{
+  "scheme": "light",
+  "surface": [
+    255,
+    242,
+    245
+  ],
+  "on_surface": [
+    77,
+    35,
+    54
+  ],
+  "accent": [
+    151,
+    59,
+    104
+  ],
+  "on_accent": [
+    255,
+    255,
+    255
+  ],
+  "panel_surface": [
+    255,
+    245,
+    238
+  ],
+  "panel_ink": [
+    100,
+    44,
+    56
+  ],
+  "context_menu": {
+    "surface": [
+      255,
+      248,
+      244
+    ],
+    "row": [
+      255,
+      255,
+      255
+    ],
+    "text": [
+      98,
+      38,
+      56
+    ],
+    "muted": [
+      121,
+      64,
+      82
+    ],
+    "disabled": [
+      190,
+      147,
+      160
+    ],
+    "divider": [
+      238,
+      208,
+      217
+    ],
+    "hover": [
+      253,
+      239,
+      242
+    ]
+  },
+  "screenshot": {
+    "surface": [
+      255,
+      248,
+      242
+    ],
+    "text": [
+      98,
+      38,
+      56
+    ],
+    "border": [
+      238,
+      183,
+      195
+    ],
+    "accent": [
+      161,
+      60,
+      89
+    ],
+    "selection": [
+      247,
+      220,
+      228
+    ],
+    "shade": [
+      74,
+      37,
+      48
+    ]
+  },
+  "wallpaper": "WallPaper/pinkpie-nya-cel-centered.png",
+  "session_lock": {
+    "surface": [
+      255,
+      248,
+      242
+    ],
+    "account": [
+      255,
+      242,
+      243
+    ],
+    "text": [
+      100,
+      44,
+      56
+    ],
+    "muted": [
+      135,
+      74,
+      87
+    ],
+    "border": [
+      238,
+      183,
+      195
+    ],
+    "accent": [
+      151,
+      52,
+      75
+    ],
+    "on_accent": [
+      255,
+      255,
+      255
+    ],
+    "shade": [
+      129,
+      55,
+      71
+    ]
+  },
+  "notifications": {
+    "palette": {
+      "surface": [
+        255,
+        248,
+        242
+      ],
+      "text": [
+        100,
+        44,
+        56
+      ],
+      "muted": [
+        135,
+        74,
+        87
+      ],
+      "body": [
+        120,
+        77,
+        86
+      ],
+      "border": [
+        238,
+        183,
+        195
+      ],
+      "icon": [
+        250,
+        212,
+        220
+      ],
+      "close": [
+        251,
+        222,
+        228
+      ],
+      "action": [
+        246,
+        195,
+        207
+      ],
+      "accent": [
+        129,
+        55,
+        71
+      ],
+      "success": [
+        54,
+        115,
+        82
+      ],
+      "warning": [
+        214,
+        124,
+        141
+      ],
+      "error": [
+        177,
+        63,
+        82
+      ],
+      "warning_surface": [
+        255,
+        241,
+        239
+      ],
+      "error_surface": [
+        255,
+        232,
+        234
+      ]
+    }
+  },
+  "name": "PinkPie",
+  "cursor_theme": "/usr/share/icons/Colloid-Pastel-cursors-light"
+}

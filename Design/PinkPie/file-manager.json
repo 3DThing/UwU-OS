@@ -1,0 +1,16 @@
+{
+  "window_width": 1120,
+  "window_height": 716,
+  "window_horizontal_reserve": 80,
+  "window_vertical_reserve": 184,
+  "tile_width": 181,
+  "tile_padding": 10,
+  "tile_gap": 13,
+  "tile_row_gap": 16,
+  "tile_icon_size": 50,
+  "tile_icon_slot_height": 59,
+  "sidebar_icon_size": 21,
+  "control_gap": 8,
+  "sidebar_icon_gap": 10,
+  "address_width_chars": 20
+}

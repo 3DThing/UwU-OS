@@ -1,0 +1,11 @@
+[Trigger]
+Operation = Remove
+Operation = Upgrade
+Type = Path
+Target = usr/lib/uwu-os/uwu-cooling-worker
+
+[Action]
+Description = Restoring system fan control before replacing the cooling service...
+When = PreTransaction
+Exec = /usr/bin/systemctl stop uwu-cooling@*.service
+AbortOnFail

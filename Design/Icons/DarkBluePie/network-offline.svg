@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Нет сети</title>
+  <circle cx="24" cy="24" r="19" fill="#d6e5fa" stroke="#08182f" stroke-width="3.5"/>
+  <ellipse cx="24" cy="24" rx="10" ry="17.5" fill="none" stroke="#20416e" stroke-width="2.2"/>
+  <path d="M7 24h11m12 0h11" fill="none" stroke="#20416e" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M24 15.5v10" fill="none" stroke="#08182f" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="24" cy="31.7" r="2.1" fill="#08182f"/>
+</svg>

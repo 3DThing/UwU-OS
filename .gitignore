@@ -1,0 +1,49 @@
+# Rust
+/target/
+**/*.rs.bk
+
+# Скомпилированные библиотеки
+*.so
+*.so.*
+*.a
+*.o
+*.dylib
+
+# Пакеты сборки (не должны быть в репозитории)
+*.pkg.tar.zst
+*.pkg.tar.xz
+packaging/arch/pkg/
+
+# Отладочные файлы
+*.pdb
+Cargo.lock.bak
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Временные файлы
+*.tmp
+*.bak
+*.log
+__pycache__/
+
+/packaging/arch/src/
+/dist/
+
+# Локальные настройки, ключи и черновики
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.figcraft

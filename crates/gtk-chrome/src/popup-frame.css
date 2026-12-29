@@ -1,0 +1,29 @@
+/* A GTK Menu owns a separate popup GtkWindow and decoration node.
+ * The latter must not paint Adwaita's 1px CSD shadow outside the card. */
+window.files-menu-window,
+window.files-menu-window:backdrop {
+  background: transparent;
+  border: 0;
+  outline: none;
+  box-shadow: none;
+}
+window.files-menu-window decoration,
+window.files-menu-window decoration:backdrop,
+window.files-menu-window.csd.popup decoration,
+window.files-menu-window.csd.popup decoration:backdrop,
+window.files-menu-window.solid-csd decoration,
+window.files-menu-window.ssd decoration {
+  background: transparent;
+  border: 0;
+  outline: none;
+  box-shadow: none;
+  margin: 0;
+  padding: 0;
+}
+menu.files-menu, menu.files-menu:backdrop {
+  border: 0;
+  outline: none;
+  box-shadow: none;
+  background-image: none;
+  margin: 0;
+}

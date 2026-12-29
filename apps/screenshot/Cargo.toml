@@ -1,0 +1,12 @@
+[package]
+name = "uwu-screenshot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+gio = "0.18.4"
+gstreamer = "0.21"
+gstreamer-app = { version = "0.21", features = ["v1_20"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+tempfile = "3"

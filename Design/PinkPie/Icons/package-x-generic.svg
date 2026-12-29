@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Архив</title>
+  <g stroke="#813747" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M13 5h14l13 13v20a5 5 0 0 1-5 5H13a5 5 0 0 1-5-5V10a5 5 0 0 1 5-5z" fill="#f197ab"/>
+  <path d="M27 5v9a4 4 0 0 0 4 4h9z" fill="#fff1e5"/>
+    <path d="M19 11h5m-8 5h5m-2 5h5m-8 5h5m-2 5h5" fill="none" stroke-width="2"/><rect x="18" y="33" width="7" height="5" rx="1.5" fill="#fff1e5" stroke-width="1.8"/>
+  </g>
+</svg>

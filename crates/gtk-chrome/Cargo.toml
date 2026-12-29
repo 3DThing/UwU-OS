@@ -1,0 +1,11 @@
+[package]
+name = "uwu-gtk-chrome"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gtk = "0.18"
+uwu-preferences = { path = "../preferences" }
+uwu-gtk-shortcuts = { path = "../gtk-shortcuts" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

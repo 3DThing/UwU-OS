@@ -1,0 +1,53 @@
+#!/bin/sh
+
+# Honour sudo's explicit input modes and keep command arguments intact.
+use_gui() {
+    while [ "$#" -gt 0 ]; do
+        case "$1" in
+            --|-)
+                break ;;
+            --askpass|--stdin|--non-interactive|--help|--version|--remove-timestamp)
+                return 1 ;;
+            --close-from|--chdir|--group|--host|--prompt|--chroot|--command-timeout|--user|--other-user)
+                [ "$#" -gt 1 ] || return 1
+                shift ;;
+            --close-from=*|--chdir=*|--group=*|--host=*|--prompt=*|--chroot=*|--command-timeout=*|--user=*|--other-user=*|--background|--bell|--edit|--list|--preserve-env|--preserve-env=*|--login|--local-host|--reset-timestamp|--no-update|--preserve-groups|--set-home|--shell|--validate)
+                ;;
+            --*)
+                return 1 ;;
+            -*)
+                flags=${1#-}
+                while [ -n "$flags" ]; do
+                    flag=${flags%"${flags#?}"}
+                    flags=${flags#?}
+                    case "$flag" in
+                        A|S|n|h|K|V) return 1 ;;
+                        C|D|g|p|R|T|u|U)
+                            if [ -z "$flags" ]; then
+                                [ "$#" -gt 1 ] || return 1
+                                shift
+                            fi
+                            break ;;
+                        B|b|e|E|H|i|k|l|N|P|s|v) ;;
+                        *) return 1 ;;
+                    esac
+                done ;;
+            *=*) ;;
+            *) break ;;
+        esac
+        shift
+    done
+    return 0
+}
+
+case ${WAYLAND_DISPLAY:-} in
+    /*) socket=$WAYLAND_DISPLAY ;;
+    ?*) socket=${XDG_RUNTIME_DIR:-/run/user/$(id -u)}/$WAYLAND_DISPLAY ;;
+    *) socket= ;;
+esac
+if [ -n "$socket" ] && [ -S "$socket" ] &&
+   [ "${SUDO_ASKPASS:-}" = /usr/lib/uwu-os/uwu-sudo-askpass ] &&
+   [ -x "$SUDO_ASKPASS" ] && use_gui "$@"; then
+    exec /usr/bin/sudo -A "$@"
+fi
+exec /usr/bin/sudo "$@"

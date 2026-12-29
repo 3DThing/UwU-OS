@@ -1,0 +1,13 @@
+[package]
+name = "uwu-system-monitor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+uwu-gtk-chrome = { path = "../../crates/gtk-chrome" }
+gtk = "0.18"
+libc = "0.2"
+async-channel = "2"
+tempfile = "3"
+nvml-wrapper = "0.13"
+uwu-autostart = { path = "../../crates/autostart" }

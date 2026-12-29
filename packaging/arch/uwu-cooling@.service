@@ -1,0 +1,21 @@
+[Unit]
+Description=UwU cooling control for fan %i
+Conflicts=sleep.target
+Before=sleep.target
+
+[Service]
+Type=notify
+ExecStart=/usr/lib/uwu-os/uwu-cooling-worker run %i
+ExecStopPost=/usr/lib/uwu-os/uwu-cooling-worker restore %i
+WatchdogSec=6s
+WatchdogSignal=SIGKILL
+TimeoutStartSec=8s
+TimeoutStopSec=5s
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=full
+PrivateTmp=yes
+PrivateDevices=yes
+RestrictAddressFamilies=AF_UNIX
+CapabilityBoundingSet=
+UMask=0022

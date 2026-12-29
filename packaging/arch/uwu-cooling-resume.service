@@ -1,0 +1,11 @@
+[Unit]
+Description=Reload UwU cooling curves after sleep
+ConditionPathExists=/var/lib/uwu-cooling/curves.json
+Before=sleep.target
+StopWhenUnneeded=yes
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/bin/true
+ExecStop=/usr/bin/systemctl --no-block --job-mode=fail start uwu-cooling-load.service

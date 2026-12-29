@@ -1,0 +1,430 @@
+/* PinkPie · Лапка */
+@define-color files_surface #fff8f8;
+@define-color files_chrome #fae7eb;
+@define-color files_outline #f1c9d2;
+@define-color files_control #f7dde2;
+@define-color files_selected #f5c7d1;
+@define-color files_tile #f9e5e9;
+@define-color files_ink #642c38;
+@define-color files_muted #874a57;
+@define-color files_accent #97344b;
+@define-color files_on_accent #ffffff;
+@define-color files_window_button #fff8f2;
+@define-color files_close_button #fad4dc;
+@define-color files_window_glyph #813747;
+
+.files-window {
+  font-family: "Noto Sans", sans-serif;
+  font-size: 13px;
+  color: @files_ink;
+  background: @files_surface;
+  border-radius: 24px;
+}
+.files-window decoration {
+  border-radius: 24px;
+  border: 0;
+  margin: 8px;
+}
+.files-window label, .files-window image { color: @files_ink; }
+.files-window headerbar, .files-window .files-sidebar, .files-window .files-status {
+  background: @files_chrome;
+  color: @files_ink;
+}
+.files-window headerbar {
+  min-height: 38px;
+  padding: 3px 18px 4px;
+  border: 0;
+  border-radius: 24px 24px 0 0;
+  box-shadow: none;
+}
+.files-window headerbar.files-main-header {
+  min-height: 34px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+}
+.files-window.files-window-expanded,
+.files-window-expanded decoration,
+.files-window-expanded headerbar.files-main-header {
+  border-radius: 0;
+  box-shadow: none;
+}
+.files-window-expanded decoration {
+  margin: 0;
+}
+.files-window button, .files-window entry {
+  color: @files_ink;
+  background: @files_control;
+  border: 1px solid transparent;
+  background-image: none;
+  background-clip: border-box;
+  outline: none;
+  border-radius: 19px;
+  box-shadow: none;
+  text-shadow: none;
+}
+.files-window entry {
+  min-height: 36px;
+  padding: 0 12px;
+}
+.files-window entry placeholder { color: @files_muted; }
+.files-window button:hover, .files-window button:active,
+.files-window button:checked, .files-window button.active { background: @files_selected; }
+.files-window button:disabled { opacity: 0.55; }
+.files-window button:focus, .files-window entry:focus {
+  outline: 1px solid @files_accent;
+  outline-offset: -3px;
+}
+.files-window headerbar .titlebutton {
+  background: @files_window_button;
+  border-radius: 16px;
+  min-width: 29px;
+  min-height: 29px;
+  padding: 0;
+  margin: 0;
+}
+.files-window headerbar .right { margin-left: 5px; }
+.files-window headerbar .titlebutton.close { background: @files_close_button; }
+.files-window headerbar .titlebutton:hover { background: @files_selected; }
+.files-main-header .files-title-glyph { color: @files_window_glyph; }
+.files-window.files-dialog {
+  background: @files_surface;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.files-window.files-dialog-rounded {
+  background: transparent;
+}
+.files-dialog .files-dialog-card {
+  background: @files_surface;
+  border: 1px solid @files_outline;
+  padding: 12px 14px;
+}
+.files-dialog-rounded .files-dialog-card {
+  border-radius: 16px;
+}
+.files-dialog .files-dialog-title {
+  font-weight: 700;
+}
+.files-dialog entry {
+  background: @files_tile;
+  border-color: @files_outline;
+  border-radius: 10px;
+  min-height: 32px;
+}
+.files-dialog .dialog-action-box,
+.files-dialog .dialog-action-area,
+.files-dialog .message-area {
+  margin: 0;
+  padding: 0;
+}
+.files-dialog .dialog-action-area button {
+  background: @files_control;
+  color: @files_ink;
+  border-radius: 10px;
+  min-height: 30px;
+  padding: 0 12px;
+}
+.files-dialog .dialog-action-area button label {
+  color: @files_ink;
+}
+.files-dialog .dialog-action-area button:hover,
+.files-dialog .dialog-action-area button:active {
+  background: @files_selected;
+}
+.files-dialog .dialog-action-area button + button {
+  margin-left: 6px;
+}
+.files-window .files-navigation, .files-window .files-modes {
+  background: @files_control;
+  border-radius: 19px;
+}
+.files-window .files-toolbar > :not(:last-child) { margin-right: 12px; }
+.files-window .files-navigation button, .files-window .files-modes button {
+  background: transparent;
+  margin: 0;
+  min-width: 34px;
+  min-height: 36px;
+  padding: 0;
+}
+.files-window .files-navigation button:hover,
+.files-window .files-navigation button:active,
+.files-window .files-modes button:hover,
+.files-window .files-modes button:active,
+.files-window .files-modes button.active { background: @files_selected; }
+.files-window .files-search { padding-left: 15px; padding-right: 7px; }
+.files-main-header .files-toolbar entry,
+.files-main-header .files-navigation button {
+  min-height: 32px;
+}
+.files-window .files-sidebar {
+  min-width: 0;
+  padding: 14px 8px 18px;
+  border: 0;
+}
+.files-window .files-section {
+  margin: 6px 10px 9px;
+  color: @files_muted;
+  font-size: 11px;
+  font-weight: 600;
+}
+.files-window .files-sidebar button {
+  background: transparent;
+  min-height: 33px;
+  padding: 0 10px;
+  margin-bottom: 4px;
+}
+.files-window .files-sidebar button:hover,
+.files-window .files-sidebar button.active { background: @files_selected; }
+.files-window .files-sidebar button.active {
+  background-image: linear-gradient(@files_accent, @files_accent);
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: 3px 17px;
+}
+.files-window .files-devices { margin-top: 19px; }
+.files-window .files-status {
+  min-height: 34px;
+  padding: 0 23px;
+  border: 0;
+  border-radius: 0 0 24px 24px;
+  font-size: 12px;
+  font-weight: normal;
+}
+.files-window .files-free-space { color: @files_muted; }
+.files-window .files-content {
+  background: @files_surface;
+  color: @files_ink;
+  padding: 33px 20px 10px 23px;
+}
+.files-window .files-heading { font-size: 30px; font-weight: bold; }
+.files-window .files-count { color: @files_muted; }
+.files-window .files-heading-row { margin-bottom: 26px; }
+.files-window .files-heading-row button,
+.files-window .files-heading-row combobox button {
+  min-height: 32px;
+  font-size: 12px;
+  margin-top: 5px;
+  padding: 0 12px;
+}
+.files-window .files-heading-row .suggested-action {
+  min-width: 102px;
+  background: @files_accent;
+  color: @files_on_accent;
+}
+.files-window .suggested-action label, .files-window .suggested-action image {
+  color: @files_on_accent;
+}
+.files-window .files-heading-row .suggested-action:hover { background: shade(@files_accent, 0.88); }
+.files-window .files-modes { margin-top: 5px; padding: 2px; }
+.files-window .files-heading-row .files-modes button {
+  min-width: 30px;
+  min-height: 26px;
+  margin: 0;
+  padding: 0;
+}
+.files-window iconview, .files-window treeview {
+  background: @files_surface;
+  color: @files_ink;
+}
+.files-window iconview.cell, .files-window iconview cell {
+  background: @files_tile;
+  color: @files_ink;
+  border: 0;
+  outline: none;
+  border-radius: 16px;
+}
+.files-window iconview.cell:hover, .files-window iconview cell:hover {
+  background: mix(@files_tile, @files_selected, 0.45);
+}
+.files-window iconview.cell:selected, .files-window iconview cell:selected,
+.files-window iconview.cell:selected:hover, .files-window iconview cell:selected:hover {
+  background: @files_selected;
+  color: @files_ink;
+}
+.files-window treeview:selected { background: @files_selected; color: @files_ink; }
+.files-menu {
+  background: @files_menu_surface;
+  color: @files_menu_text;
+  border: 0;
+  outline: none;
+  box-shadow: none;
+  background-image: none;
+  border-radius: 16px;
+  padding: 7px;
+  min-width: 264px;
+  font-family: "Noto Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+}
+.files-background-menu {
+  min-width: 248px;
+}
+.files-create-menu {
+  min-width: 234px;
+}
+.files-menu menuitem {
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 9px;
+  background: @files_menu_row;
+}
+.files-menu menuitem,
+.files-menu menuitem label,
+.files-menu menuitem image {
+  color: @files_menu_text;
+}
+.files-menu menuitem:hover {
+  background: @files_menu_hover;
+}
+.files-menu menuitem:disabled,
+.files-menu menuitem:disabled label,
+.files-menu menuitem:disabled image {
+  color: @files_menu_disabled;
+}
+.files-menu menuitem .files-menu-shortcut {
+  color: @files_menu_muted;
+  font-size: 11px;
+  font-weight: normal;
+}
+.files-menu separator {
+  min-height: 1px;
+  margin: 4px;
+  background: @files_menu_divider;
+}
+
+.files-window scrollbar,
+.files-window scrollbar trough {
+  background: @files_control;
+  background-image: none;
+  border: 0;
+  border-radius: 8px;
+  box-shadow: none;
+}
+.files-window scrollbar {
+  padding: 2px;
+}
+.files-window scrollbar slider {
+  background: @files_accent;
+  background-image: none;
+  border: 2px solid @files_control;
+  border-radius: 8px;
+  box-shadow: none;
+}
+.files-window scrollbar.vertical slider {
+  min-width: 7px;
+  min-height: 28px;
+}
+.files-window scrollbar.horizontal slider {
+  min-width: 28px;
+  min-height: 7px;
+}
+.files-window scrollbar slider:hover,
+.files-window scrollbar slider:active {
+  background: shade(@files_accent, 0.85);
+}
+.files-window scrolledwindow junction {
+  background: @files_control;
+  background-image: none;
+}
+
+.files-window iconview rubberband,
+.files-window treeview rubberband {
+  background: alpha(@files_selected, 0.35);
+  border: 1px solid @files_accent;
+}
+
+window.files-window.background:backdrop { background-color: @files_surface; }
+.files-window headerbar:backdrop {
+  background: mix(@files_chrome, @files_ink, 0.10);
+  color: mix(@files_ink, @files_surface, 0.24);
+}
+.files-window headerbar:backdrop button,
+.files-window headerbar:backdrop label,
+.files-window headerbar:backdrop image {
+  color: mix(@files_ink, @files_surface, 0.24);
+}
+
+.files-window entry selection {
+  background-color: @files_accent;
+  color: @files_on_accent;
+}
+
+.files-window entry.files-name-entry,
+.files-window entry.files-name-entry:focus {
+  min-height: 0;
+  min-width: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.files-window entry.files-name-entry.files-grid-name {
+  font-size: 14px;
+}
+
+.files-window iconview.cell, .files-window iconview cell {
+  background: transparent;
+  color: @files_ink;
+  text-shadow: none;
+}
+.files-window iconview.cell:selected, .files-window iconview cell:selected {
+  color: @files_ink;
+}
+
+/* GTK leaves the cell caption underneath its inline editor. */
+.files-window entry.files-name-entry.files-cell-name,
+.files-window entry.files-name-entry.files-cell-name:focus {
+  background: @files_selected;
+  color: @files_ink;
+  text-shadow: none;
+}
+.files-window treeview,
+.files-window treeview:selected,
+.files-window iconview.cell:selected:hover,
+.files-window iconview cell:selected:hover {
+  color: @files_ink;
+  text-shadow: none;
+}
+.files-window entry.files-name-entry selection {
+  color: @files_ink;
+  background: alpha(@files_accent, 0.25);
+}
+
+/* Captions use the app surface, never the desktop's contrast outline. */
+.files-window iconview, .files-window iconview.cell, .files-window iconview cell,
+.files-window treeview, .files-window treeview.view, .files-window treeview cell,
+.files-window entry.files-name-entry {
+  color: @files_ink;
+  text-shadow: none;
+  -gtk-icon-shadow: none;
+}
+.files-window iconview.cell:hover, .files-window iconview cell:hover {
+  background: @files_tile;
+}
+.files-window iconview.cell:selected, .files-window iconview cell:selected,
+.files-window iconview.cell:selected:hover, .files-window iconview cell:selected:hover,
+.files-window treeview.view:selected, .files-window treeview cell:selected {
+  background: @files_selected;
+  color: @files_ink;
+  text-shadow: none;
+}
+
+.files-window .files-sidebar.compact { padding-left: 4px; padding-right: 4px; }
+.files-window .files-sidebar.compact button { padding-left: 4px; padding-right: 4px; }
+.files-window .files-sidebar-split > separator { min-width: 6px; background: @files_chrome; }
+.files-window .files-sidebar-split > separator:hover { background: @files_accent; }
+
+/* Show the insertion edge without shifting any sidebar rows. */
+.files-window .files-sidebar button.bookmark-before { box-shadow: inset 0 2px @files_accent; }
+.files-window .files-sidebar button.bookmark-after { box-shadow: inset 0 -2px @files_accent; }
+
+/* Material-style softer selection corners for file tiles. Theme colors stay semantic. */
+.files-window iconview.cell, .files-window iconview cell,
+.files-window iconview.cell:hover, .files-window iconview cell:hover,
+.files-window iconview.cell:selected, .files-window iconview cell:selected {
+  border-radius: 28px;
+}

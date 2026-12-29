@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Лапка
+Comment=Проводник UwU OS
+TryExec=uwu-files
+Exec=env GDK_BACKEND=wayland uwu-files %u
+Icon=folder
+Terminal=false
+Categories=System;FileManager;
+MimeType=inode/directory;

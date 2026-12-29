@@ -1,0 +1,110 @@
+{
+  "scheme": "dark",
+  "surface": [
+    47,
+    32,
+    48
+  ],
+  "on_surface": [
+    239,
+    203,
+    223
+  ],
+  "accent": [
+    239,
+    168,
+    206
+  ],
+  "on_accent": [
+    47,
+    32,
+    48
+  ],
+  "panel_surface": [
+    55,
+    35,
+    55
+  ],
+  "panel_ink": [
+    239,
+    203,
+    223
+  ],
+  "wallpaper": "../WallPaper/Shadowpink.png",
+  "notifications": {
+    "palette": {
+      "surface": [
+        55,
+        35,
+        55
+      ],
+      "text": [
+        239,
+        203,
+        223
+      ],
+      "muted": [
+        198,
+        164,
+        184
+      ],
+      "body": [
+        198,
+        164,
+        184
+      ],
+      "border": [
+        121,
+        82,
+        109
+      ],
+      "icon": [
+        86,
+        54,
+        79
+      ],
+      "close": [
+        83,
+        54,
+        76
+      ],
+      "action": [
+        112,
+        68,
+        95
+      ],
+      "accent": [
+        239,
+        168,
+        206
+      ],
+      "success": [
+        145,
+        209,
+        159
+      ],
+      "warning": [
+        218,
+        169,
+        121
+      ],
+      "error": [
+        238,
+        139,
+        160
+      ],
+      "warning_surface": [
+        76,
+        43,
+        54
+      ],
+      "error_surface": [
+        87,
+        40,
+        57
+      ]
+    }
+  },
+  "name": "ShadowPink",
+  "cursor_theme": "/usr/share/icons/Colloid-Pastel-cursors-dark"
+}

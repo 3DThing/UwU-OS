@@ -1,0 +1,9 @@
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="model/x-brep"><comment>BREP model</comment><glob pattern="*.brep"/></mime-type>
+  <mime-type type="model/x-fbx"><comment>FBX model</comment><glob pattern="*.fbx"/></mime-type>
+  <mime-type type="model/x-ply"><comment>PLY model</comment><glob pattern="*.ply"/></mime-type>
+  <mime-type type="model/x-off"><comment>OFF model</comment><glob pattern="*.off"/></mime-type>
+  <mime-type type="model/x-ifc"><comment>IFC model</comment><glob pattern="*.ifc"/></mime-type>
+  <mime-type type="model/vnd.collada+xml"><comment>DAE model</comment><glob pattern="*.dae"/></mime-type>
+  <mime-type type="model/x3d+xml"><comment>X3D model</comment><glob pattern="*.x3d"/></mime-type>
+</mime-info>

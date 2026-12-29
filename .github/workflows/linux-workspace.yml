@@ -1,0 +1,58 @@
+name: Linux workspace
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  arch:
+    runs-on: ubuntu-latest
+    container: archlinux:base-devel
+    timeout-minutes: 75
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - run: pacman -Syu --noconfirm --needed git python rustup cage
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Install PKGBUILD dependencies
+        run: |
+          useradd -m builder
+          chown -R builder:builder "$PWD"
+          runuser -u builder -- bash -c 'source packaging/arch/PKGBUILD; printf "%s\n" "${depends[@]}" "${makedepends[@]}"' > /tmp/dependencies
+          mapfile -t packages < <(sed -E 's/[<=>].*//; /^rust$/d' /tmp/dependencies)
+          pacman -S --noconfirm --needed -- "${packages[@]}"
+          cat /etc/os-release
+          pacman -Q
+          runuser -u builder -- rustup toolchain install 1.100.1 --profile minimal --component clippy,rustfmt
+          runuser -u builder -- rustup default 1.100.1
+      - name: Build, test and verify package as unprivileged user
+        run: |
+          runuser -u builder -- bash -euo pipefail <<'CHECK'
+          rustc -Vv
+          pkg-config --exists epoxy gdk-pixbuf-2.0 gio-2.0 gtk+-3.0 polkit-agent-1 glycin-2
+          for h in glm/glm.hpp assimp/scene.h opencascade/Standard.hxx; do test -f "/usr/include/$h"; done
+          cargo fmt --all -- --check
+          cargo check --workspace --locked
+          cargo clippy --workspace --all-targets --locked --no-deps -- -D warnings
+          cargo test --workspace --locked
+          cargo build --workspace --release --locked
+          bash tools/check-graphics.sh
+          gcc -Wall -Wextra -Werror -o /tmp/auth-test apps/session-lock/test_auth.c -lpam
+          /tmp/auth-test
+          for f in apps/sudo-askpass/sudo packaging/arch/{uwu-os-session,uwu-sleep-profile,screenfetch}; do sh -n "$f"; done
+          for f in packaging/arch/{PKGBUILD,*.sh}; do bash -n "$f"; done
+          python -m unittest discover -s tools -p 'test_*.py'
+          revision=$(git rev-parse HEAD)
+          export CARGO_TARGET_DIR="$PWD/target"
+          cd packaging/arch
+          makepkg --cleanbuild --clean --noconfirm --holdver
+          bash verify-package.sh uwu-os-session-*.pkg.tar.zst "$revision"
+          CHECK

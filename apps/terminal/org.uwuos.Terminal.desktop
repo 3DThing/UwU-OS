@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Мурмур
+Name[en]=Murmur
+Comment=Терминал UwU OS
+Exec=uwu-terminal
+TryExec=uwu-terminal
+Icon=utilities-terminal
+Terminal=false
+Categories=System;TerminalEmulator;
+X-TerminalArgExec=-e
+X-TerminalArgDir=--working-directory=

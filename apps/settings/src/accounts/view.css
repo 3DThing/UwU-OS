@@ -1,0 +1,47 @@
+.accounts { padding-top: 6px; }
+.accounts .identity, .accounts .editor, .accounts button.account-row {
+    background: mix(SURFACE, ACCENT, 0.045);
+    border: 1px solid mix(SURFACE, ACCENT, 0.21);
+    border-radius: 15px;
+    padding: 11px 16px;
+}
+.accounts .identity { padding: 14px 18px; }
+.accounts .editor { padding: 20px; }
+.accounts label.display-name { font-size: 21px; font-weight: 700; }
+.accounts label.section { font-size: 16px; font-weight: 700; margin: 3px 4px 1px; }
+.accounts label.item-title { font-size: 15px; font-weight: 600; }
+.accounts label.field, .accounts label.role { font-size: 14px; font-weight: 600; }
+.accounts label.subtle { font-size: 13px; color: mix(INK, SURFACE, 0.23); }
+.accounts label.notice { padding: 4px; color: INK; }
+.accounts .monogram { color: mix(SURFACE, ACCENT, 0.30); }
+.accounts label.initial, .accounts label.large-initial { font-weight: bold; color: INK; font-size: 18px; }
+.accounts label.large-initial { font-size: 28px; }
+.accounts image.glyph {
+    border-radius: 24px;
+    color: mix(ACCENT, INK, 0.28);
+    background-color: mix(SURFACE, ACCENT, 0.14);
+    padding: 9px;
+}
+.accounts button { padding: 5px 13px; border-radius: 18px; font-weight: 600; }
+.accounts button.quiet, .accounts button.photo {
+    padding: 5px 8px;
+    background: transparent;
+    color: ACCENT;
+}
+.accounts button.photo { padding: 2px 3px; font-size: 13px; min-height: 20px; }
+.accounts button.account-row { font-weight: normal; }
+.accounts button:hover { background: mix(SURFACE, ACCENT, 0.15); }
+.accounts button:active { background: mix(SURFACE, ACCENT, 0.23); color: INK; }
+.accounts button.primary { background: ACCENT; color: CONTRAST; }
+.accounts button.primary:hover { background: mix(ACCENT, INK, 0.26); }
+.accounts button.primary:active { background: mix(ACCENT, INK, 0.40); }
+.accounts button:focus, .accounts entry:focus { border-color: ACCENT; }
+.accounts button.primary:focus { border-color: INK; box-shadow: inset 0 0 0 2px SURFACE; }
+.accounts button.remove .item-title, .accounts button.remove .glyph, .accounts label.failure { color: DANGER; }
+.accounts button:disabled { opacity: 0.65; }
+.accounts entry { background: SURFACE; padding: 6px 10px; border-color: mix(SURFACE, ACCENT, 0.25); }
+.accounts entry placeholder { color: mix(INK, SURFACE, 0.32); }
+.accounts button.avatar { padding: 2px; border-radius: 48px; background: transparent; }
+.accounts button.avatar:hover { background: mix(SURFACE, ACCENT, 0.22); }
+.accounts .identity:drop(active) { background: mix(SURFACE, ACCENT, 0.18); border-color: ACCENT; }
+.accounts .identity button.quiet { padding: 2px 6px; }

@@ -1,0 +1,108 @@
+#!/bin/sh
+# Hardware compatibility default, invoked by the system manager before
+# systemd-sleep selects its explicit MemorySleepMode and freezes users.
+# An optional alternate root is solely for offline tests.
+set -eu
+restore=no
+if [ "${1:-}" = --restore ]; then
+    restore=yes
+    shift
+fi
+[ "$#" -le 1 ] || exit 2
+root=${1:-/}
+case "$root" in /*) ;; *) exit 2 ;; esac
+root=${root%/}
+dmi="$root/sys/class/dmi/id"
+modes="$root/sys/power/mem_sleep"
+
+state="$root/run/uwu-sleep-rp05"
+fallback="$root/run/uwu-sleep-s3-failed"
+port="$root/sys/bus/pci/devices/0000:00:1c.4"
+wake="$port/power/wakeup"
+
+# ExecStopPost also runs when systemd-sleep fails. Only undo our own changes.
+if [ "$restore" = yes ]; then
+    [ -f "$state" ] || exit 0
+    read -r started previous < "$state"
+    if [ "${SERVICE_RESULT:-success}" != success ] ||
+       [ "$(( $(date +%s) - started ))" -lt 10 ]; then
+        touch "$fallback"
+        echo 'UwU sleep profile: short or failed S3 cycle, using s2idle until reboot' >&2
+    fi
+    result=0
+    printf '%s\n' enabled > "$wake" || result=1
+    printf '%s\n' "$previous" > "$modes" || result=1
+    if [ "$result" = 0 ]; then rm -f "$state"; fi
+    exit "$result"
+fi
+
+IFS= read -r vendor < "$dmi/sys_vendor" 2>/dev/null || exit 0
+IFS= read -r product < "$dmi/product_name" 2>/dev/null || exit 0
+[ "$vendor" = 'Apple Inc.' ] && [ "$product" = 'MacBookAir7,2' ] || exit 0
+
+# Respect an explicit kernel command-line choice; systemd-sleep also
+# honors an explicit MemorySleepMode= from sleep.conf after this helper.
+if [ -r "$root/proc/cmdline" ]; then
+    IFS= read -r cmdline < "$root/proc/cmdline" || exit 0
+    case " $cmdline " in
+        *" mem_sleep_default="*) exit 0 ;;
+    esac
+fi
+
+if [ ! -r "$modes" ]; then
+    echo 'UwU sleep profile: mem_sleep unavailable; leaving kernel policy unchanged' >&2
+    exit 0
+fi
+IFS= read -r available < "$modes" || exit 1
+# Try S3 only with the internal Falcon Ridge bridge and no attached
+# Thunderbolt peripherals. Keep USB, lid and power button wake untouched.
+try_deep() {
+    [ ! -e "$fallback" ] && [ ! -e "$state" ] || return 1
+    case " $available " in
+        *" [s2idle] deep "*) previous=s2idle ;;
+        *" s2idle [deep] "*) previous=deep ;;
+        *) return 1 ;;
+    esac
+    tb="$root/sys/bus/thunderbolt/devices"
+    [ -d "$tb/0-0" ] || return 1
+    for device in "$tb"/0-[1-9]*; do
+        [ ! -e "$device" ] || return 1
+    done
+    [ -r "$port/firmware_node/path" ] && [ -w "$wake" ] || return 1
+    [ "$(cat "$port/firmware_node/path")" = '\_SB_.PCI0.RP05' ] || return 1
+    [ "$(cat "$wake")" = enabled ] || return 1
+    if [ -z "$root" ]; then
+        config=$(systemd-analyze cat-config systemd/sleep.conf) || return 1
+        if printf '%s\n' "$config" | grep -Eq '^[[:space:]]*MemorySleepMode[[:space:]]*='; then
+            return 1
+        fi
+    fi
+    started=$(date +%s) || return 1
+    printf '%s %s\n' "$started" "$previous" > "$state" || return 1
+    if printf '%s\n' disabled > "$wake" && printf '%s\n' deep > "$modes"; then
+        echo 'UwU sleep profile: selected deep with RP05 wake suspended'
+        return 0
+    fi
+    printf '%s\n' enabled > "$wake" || exit 1
+    rm -f "$state" || exit 1
+    return 1
+}
+try_deep && exit 0
+
+case " $available " in
+    *" [s2idle] "*)
+        echo 'UwU sleep profile: MacBookAir7,2 already uses s2idle'
+        ;;
+    *" s2idle "*)
+        # A failed write must be visible and must not silently proceed with
+        # the known-broken deep default on the matched model.
+        if ! printf '%s\n' s2idle > "$modes"; then
+            echo 'UwU sleep profile: unable to select s2idle' >&2
+            exit 1
+        fi
+        echo 'UwU sleep profile: MacBookAir7,2 selected s2idle'
+        ;;
+    *)
+        echo 'UwU sleep profile: s2idle not supported; leaving kernel policy unchanged' >&2
+        ;;
+esac

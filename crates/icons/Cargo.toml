@@ -1,0 +1,11 @@
+[package]
+name = "uwu-icons"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gio = "0.18.4"
+gdk-pixbuf = "0.18.5"
+tempfile = "3"
+image = { version = "0.25", default-features = false, features = ["png"] }
+resvg = { version = "0.45", default-features = false }

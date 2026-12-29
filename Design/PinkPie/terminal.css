@@ -1,0 +1,360 @@
+.murmur-dialog, .murmur-menu {
+  background: @murmur_surface;
+  color: @murmur_ink;
+}
+.murmur {
+  background-color: transparent;
+  color: @murmur_ink;
+}
+.murmur decoration, .murmur-dialog decoration {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  margin: 8px;
+}
+.murmur decoration {
+  border-radius: 16px;
+}
+.murmur scrolledwindow, .murmur-dialog scrolledwindow,
+.murmur viewport, .murmur-dialog viewport {
+  border: none;
+  box-shadow: none;
+  background: transparent;
+}
+.murmur scrollbar, .murmur-dialog scrollbar {
+  border: none;
+  background: transparent;
+  box-shadow: none;
+}
+.murmur scrollbar slider, .murmur-dialog scrollbar slider {
+  background: @murmur_divider;
+  border: 2px solid transparent;
+  box-shadow: none;
+}
+.murmur.maximized decoration, .murmur.fullscreen decoration {
+  border-radius: 0;
+  box-shadow: none;
+  margin: 0;
+}
+.murmur headerbar {
+  min-height: 54px;
+  padding: 0 14px;
+  background: @murmur_chrome;
+  color: @murmur_ink;
+  box-shadow: none;
+  border: none;
+  border-radius: 16px 16px 0 0;
+}
+.murmur.maximized headerbar, .murmur.fullscreen headerbar {
+  border-radius: 0;
+}
+.murmur button, .murmur-dialog button, .murmur-menu button {
+  min-height: 36px;
+  padding: 0 12px;
+  border: none;
+  border-radius: 12px;
+  background: @murmur_control;
+  color: @murmur_ink;
+  box-shadow: none;
+  text-shadow: none;
+  outline: none;
+}
+.murmur button:hover, .murmur button:checked, .murmur-dialog button:hover, .murmur-menu button:hover {
+  background: @murmur_active_tab;
+}
+.murmur button:focus, .murmur-dialog button:focus, .murmur-menu button:focus {
+  box-shadow: inset 0 0 0 1px @murmur_action;
+}
+.murmur button.murmur-round {
+  min-width: 36px;
+  min-height: 36px;
+  padding: 0;
+  border-radius: 50%;
+}
+.murmur .murmur-tab {
+  min-width: 125px;
+  border-radius: 12px;
+  margin-bottom: 2px;
+  background: @murmur_surface;
+}
+.murmur .murmur-tab button {
+  margin: 0;
+  background: transparent;
+}
+.murmur .murmur-tab button:hover {
+  background: @murmur_control;
+}
+.murmur .murmur-tab .murmur-tab-close {
+  min-width: 24px;
+  min-height: 24px;
+  margin: 0 4px 0 0;
+}
+.murmur .murmur-tab.murmur-active {
+  background: @murmur_active_tab;
+}
+.murmur vte-terminal {
+  padding: 34px 32px 24px;
+}
+.murmur .murmur-status, .murmur .murmur-serial {
+  min-height: 35px;
+  padding: 0 20px;
+  background: @murmur_chrome;
+  color: @murmur_ink;
+}
+.murmur .murmur-status {
+  border-radius: 0 0 16px 16px;
+}
+.murmur.maximized .murmur-status, .murmur.fullscreen .murmur-status {
+  border-radius: 0;
+}
+.murmur .murmur-serial {
+  min-height: 60px;
+  padding: 9px 28px 11px;
+}
+.murmur-dialog entry, .murmur .murmur-serial entry {
+  background: @murmur_chrome;
+  color: @murmur_ink;
+  border-radius: 10px;
+}
+.murmur-dialog decoration {
+  border-radius: 24px;
+}
+.murmur-dialog.csd {
+  /* GTK draws the titlebar above the dialog background. */
+  border-radius: 0 0 24px 24px;
+  box-shadow: inset 1px -1px @murmur_outline, inset -1px 0 @murmur_outline;
+}
+.murmur-dialog headerbar {
+  min-height: 62px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 24px 24px 0 0;
+  box-shadow: none;
+  background: @murmur_surface;
+  color: @murmur_ink;
+}
+.murmur-dialog headerbar .title {
+  font-size: 24px;
+  font-weight: bold;
+}
+.murmur-dialog headerbar button.titlebutton {
+  min-width: 32px;
+  min-height: 32px;
+  padding: 0;
+  border-radius: 50%;
+}
+.murmur-dialog notebook,
+.murmur-dialog notebook > header,
+.murmur-dialog notebook > stack {
+  background: @murmur_surface;
+  color: @murmur_ink;
+}
+.murmur-dialog notebook > header {
+  border: none;
+  border-bottom: 1px solid @murmur_divider;
+}
+.murmur-dialog notebook > header tab {
+  border: none;
+  outline: none;
+  color: @murmur_ink;
+  box-shadow: none;
+  border-radius: 12px 12px 0 0;
+  background: transparent;
+}
+.murmur-dialog notebook > header tab:hover {
+  background: @murmur_field;
+}
+.murmur-dialog notebook > header tab:checked,
+.murmur-dialog notebook > header tab:checked:hover {
+  background: @murmur_control;
+  box-shadow: inset 0 -2px @murmur_action;
+}
+.murmur-dialog notebook > header tab label {
+  color: @murmur_ink;
+}
+.murmur-dialog vte-terminal {
+  padding: 8px 12px;
+}
+.murmur, .murmur-dialog, .murmur-menu {
+  font-family: "Noto Sans", sans-serif;
+  font-size: 13px;
+}
+.murmur button.murmur-connections {
+  min-width: 148px;
+  padding: 0;
+  border-radius: 18px;
+}
+.murmur .murmur-tab.murmur-ssh { min-width: 140px; }
+.murmur .murmur-tab.murmur-uart { min-width: 132px; }
+.murmur .murmur-active label, .murmur .murmur-status { font-weight: 600; }
+.murmur .murmur-status { font-size: 12px; }
+.murmur-detail, .murmur-menu-caption { color: @murmur_muted; font-size: 12px; }
+.murmur-menu {
+  border-radius: 24px;
+  border: 1px solid @murmur_outline;
+  box-shadow: none;
+  padding: 0;
+}
+.murmur-menu-body { min-width: 320px; padding: 10px; }
+.murmur-menu-title { font-weight: bold; font-size: 20px; margin: 0 8px; }
+.murmur-menu-caption { margin: 0 8px; }
+.murmur-menu button { min-height: 32px; border-radius: 16px; }
+.murmur-menu button.murmur-profile {
+  min-height: 46px;
+  padding: 0 13px;
+  border-radius: 12px;
+  background: @murmur_chrome;
+}
+.murmur-menu button.murmur-profile:hover, .murmur-menu button.murmur-profile:focus {
+  background: @murmur_active_tab;
+}
+.murmur-profile-name { font-weight: bold; }
+.murmur-dialog .murmur-primary, .murmur .murmur-primary {
+  background: @murmur_action;
+  color: @murmur_on_action;
+}
+.murmur-dialog .murmur-primary:hover, .murmur .murmur-primary:hover {
+  background: shade(@murmur_action, 0.9);
+}
+.murmur-dialog .murmur-actions {
+  -GtkButtonBox-child-internal-pad-x: 0;
+  margin: 0 24px 16px;
+  padding: 12px 0 0;
+  border-top: 1px solid @murmur_divider;
+}
+.murmur-dialog .murmur-actions button { min-width: 72px; border-radius: 18px; }
+.murmur-dialog .murmur-actions .murmur-primary { min-width: 109px; }
+.murmur-dialog entry {
+  min-height: 32px;
+  background: @murmur_field;
+  border: 1px solid @murmur_divider;
+  box-shadow: none;
+}
+.murmur-dialog entry:focus {
+  border-color: @murmur_action;
+}
+.murmur-dialog spinbutton {
+  background: @murmur_field;
+  border: 1px solid @murmur_divider;
+  border-radius: 10px;
+  box-shadow: none;
+}
+.murmur-dialog spinbutton entry {
+  border: none;
+  background: transparent;
+  color: @murmur_ink;
+}
+.murmur-dialog spinbutton:focus {
+  border-color: @murmur_action;
+}
+.murmur-dialog switch {
+  background: @murmur_control;
+  border: 1px solid @murmur_divider;
+  box-shadow: none;
+  color: @murmur_ink;
+}
+.murmur-dialog switch:checked {
+  background: @murmur_active_tab;
+}
+.murmur-dialog switch slider {
+  background: @murmur_surface;
+  border: 1px solid @murmur_divider;
+  box-shadow: none;
+}
+.murmur-dialog .murmur-auth {
+  border-radius: 21px;
+  padding: 4px;
+  background: @murmur_control;
+}
+.murmur-dialog .murmur-auth radiobutton {
+  min-height: 34px;
+  border-radius: 17px;
+}
+.murmur-dialog .murmur-auth radiobutton:checked { background: @murmur_active_tab; }
+.murmur-dialog .murmur-section { font-size: 15px; font-weight: bold; margin-top: 4px; }
+.murmur-dialog .murmur-settings-general, .murmur-dialog .murmur-settings-colors { padding-top: 12px; }
+.murmur-dialog .murmur-color-cell {
+  background: @murmur_field;
+  border-radius: 11px;
+  min-height: 41px;
+  padding: 0 6px;
+}
+.murmur-dialog separator { background: @murmur_divider; }
+.murmur .murmur-serial-value {
+  min-height: 37px;
+  padding: 0 9px;
+  border-radius: 11px;
+  background: @murmur_surface;
+}
+.murmur .murmur-serial-send {
+  background: @murmur_serial_input;
+  padding: 6px 12px;
+  margin: 0 25px 26px;
+  border-radius: 12px;
+}
+.murmur .murmur-serial-send entry {
+  min-height: 30px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+.murmur .murmur-serial-send entry placeholder { color: @murmur_muted; }
+.murmur .murmur-serial-disconnect { min-width: 88px; min-height: 37px; border-radius: 18px; }
+.murmur .murmur-serial-send button.murmur-primary { min-width: 152px; }
+.murmur .murmur-serial-send button { min-height: 30px; border-radius: 15px; }
+.murmur-dialog-body { padding: 4px 24px 12px; }
+.murmur-dialog headerbar .murmur-dialog-title { font-size: 24px; font-weight: bold; }
+.murmur .murmur-window-controls { margin-right: 4px; }
+.murmur button.murmur-window-control {
+  min-width: 32px;
+  min-height: 32px;
+  background: @murmur_surface;
+}
+.murmur button.murmur-window-close { background: @murmur_close; }
+.murmur button.murmur-window-control:hover { background: @murmur_active_tab; }
+.murmur-dialog button.murmur-swatch {
+  min-width: 36px;
+  min-height: 30px;
+  padding: 0;
+  border-radius: 7px;
+  background: transparent;
+}
+.murmur-dialog notebook > header tab {
+  min-width: 184px;
+  min-height: 36px;
+  padding: 0 8px;
+  margin-right: 4px;
+}
+.murmur-dialog .murmur-scheme { min-width: 190px; min-height: 38px; }
+
+/* PinkPie color picker */
+.murmur-dialog.murmur-picker {
+  background: @murmur_surface;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+}
+.murmur-dialog.murmur-picker-rounded { background: transparent; }
+.murmur-picker-surface { background: @murmur_surface; }
+.murmur-picker-rounded .murmur-picker-surface { border-radius: 24px; }
+.murmur-picker-heading { color: @murmur_ink; font-size: 20px; font-weight: bold; }
+.murmur-dialog.murmur-picker button { border-radius: 18px; }
+.murmur-dialog.murmur-picker .murmur-picker-close {
+  padding: 0;
+  min-width: 34px;
+  min-height: 36px;
+  font-weight: bold;
+}
+.murmur-dialog.murmur-picker entry.error { border-color: @murmur_action; }
+.murmur-dialog.murmur-picker button:disabled { opacity: 0.55; }
+
+window.murmur.background:backdrop { background-color: transparent; }
+.murmur headerbar:backdrop {
+  background: mix(@murmur_chrome, @murmur_ink, 0.10);
+  color: mix(@murmur_ink, @murmur_chrome, 0.24);
+}
+.murmur headerbar:backdrop button,
+.murmur headerbar:backdrop label,
+.murmur headerbar:backdrop image {
+  color: mix(@murmur_ink, @murmur_chrome, 0.24);
+}

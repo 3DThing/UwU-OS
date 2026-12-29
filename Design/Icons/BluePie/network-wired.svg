@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Проводное соединение</title>
+  <path d="M24 33v9" fill="none" stroke="#315a81" stroke-width="4" stroke-linecap="round"/>
+  <path d="M12 8h24a4 4 0 0 1 4 4v15a4 4 0 0 1-4 4h-5l-3 5h-8l-3-5h-5a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4z"
+        fill="#97d3f1" stroke="#315a81" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M18 14v7m6-7v7m6-7v7" fill="none" stroke="#315a81" stroke-width="3" stroke-linecap="round"/>
+</svg>

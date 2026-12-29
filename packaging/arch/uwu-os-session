@@ -1,0 +1,19 @@
+#!/bin/sh
+set -eu
+
+# This entry runs on the display manager's own VT.
+unset DISPLAY WAYLAND_DISPLAY WAYLAND_SOCKET
+export LIBSEAT_BACKEND=logind
+export XDG_CURRENT_DESKTOP=Paw:UwU
+export XDG_SESSION_DESKTOP=paw
+export XDG_SESSION_TYPE=wayland
+export GTK_USE_PORTAL=1
+export UWU_THEME=/usr/share/uwu-os/Design/PinkPie/theme.json
+
+# Publish the desktop identity before session initialization can activate
+# any D-Bus service. The compositor publishes its display socket later.
+if ! dbus-update-activation-environment --systemd XDG_CURRENT_DESKTOP XDG_SESSION_DESKTOP XDG_SESSION_TYPE GTK_USE_PORTAL; then
+    printf '%s\n' 'UwU OS: unable to publish initial portal environment' >&2
+fi
+
+exec /usr/lib/uwu-os/uwu-session --drm

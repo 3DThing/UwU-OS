@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Paw Desktop (UwU OS)
+Comment=Start the UwU OS desktop session
+Comment[ru]=Запустить рабочий стол UwU OS
+Exec=/usr/bin/uwu-os-session
+TryExec=/usr/bin/uwu-os-session
+X-LightDM-DesktopName=Paw
+X-LightDM-Session-Type=wayland

@@ -1,0 +1,110 @@
+{
+  "scheme": "light",
+  "surface": [
+    246,
+    251,
+    255
+  ],
+  "on_surface": [
+    35,
+    75,
+    106
+  ],
+  "accent": [
+    31,
+    103,
+    151
+  ],
+  "on_accent": [
+    246,
+    251,
+    255
+  ],
+  "panel_surface": [
+    255,
+    255,
+    255
+  ],
+  "panel_ink": [
+    35,
+    75,
+    106
+  ],
+  "wallpaper": "../WallPaper/whitblue-v2.png",
+  "notifications": {
+    "palette": {
+      "surface": [
+        246,
+        251,
+        255
+      ],
+      "text": [
+        35,
+        75,
+        106
+      ],
+      "muted": [
+        64,
+        100,
+        124
+      ],
+      "body": [
+        64,
+        100,
+        124
+      ],
+      "border": [
+        181,
+        211,
+        230
+      ],
+      "icon": [
+        220,
+        238,
+        249
+      ],
+      "close": [
+        224,
+        237,
+        247
+      ],
+      "action": [
+        196,
+        224,
+        243
+      ],
+      "accent": [
+        31,
+        103,
+        151
+      ],
+      "success": [
+        44,
+        119,
+        91
+      ],
+      "warning": [
+        172,
+        117,
+        49
+      ],
+      "error": [
+        171,
+        58,
+        77
+      ],
+      "warning_surface": [
+        255,
+        244,
+        230
+      ],
+      "error_surface": [
+        255,
+        235,
+        239
+      ]
+    }
+  },
+  "name": "BlueSea",
+  "cursor_theme": "/usr/share/icons/Colloid-Pastel-cursors-light"
+}

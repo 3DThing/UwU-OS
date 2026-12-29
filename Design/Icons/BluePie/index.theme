@@ -1,0 +1,11 @@
+[Icon Theme]
+Name=BluePie
+Comment=BluePie icons for UwU OS
+Inherits=Adwaita,hicolor
+Directories=.
+
+[.]
+Size=48
+Type=Scalable
+MinSize=16
+MaxSize=256

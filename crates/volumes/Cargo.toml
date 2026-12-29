@@ -1,0 +1,9 @@
+[package]
+name = "uwu-volumes"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gio = "0.18.4"
+serde = { version = "1", features = ["derive"] }
+async-channel = "2"

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=UwU Viewer
+Comment=Просмотр изображений, 3D-моделей и деталей САПР
+Exec=uwu-viewer %f
+TryExec=uwu-viewer
+Icon=org.uwuos.Viewer
+Terminal=false
+Categories=Graphics;Viewer;Photography;3DGraphics;
+Keywords=Фото;Рисунок;Просмотр;3D;Модель;САПР;Mesh;CAD;Image;Viewer;
+MimeType=image/apng;image/avif;image/bmp;image/gif;image/heif;image/jp2;image/jpeg;image/jxl;image/png;image/qoi;image/svg+xml;image/svg+xml-compressed;image/tiff;image/vnd.microsoft.icon;image/vnd.ms-dds;image/vnd.radiance;image/webp;image/x-exr;image/x-jp2-codestream;image/x-portable-anymap;image/x-portable-bitmap;image/x-portable-graymap;image/x-portable-pixmap;image/x-tga;image/x-win-bitmap;image/x-xbitmap;image/x-xpixmap;model/3mf;model/gltf+json;model/gltf-binary;model/iges;model/obj;model/step;model/stl;model/vrml;model/x-brep;model/x-fbx;model/x-ply;model/x-off;model/x-ifc;model/vnd.collada+xml;model/x3d+xml;image/vnd.dxf;image/x-3ds;application/x-blender;

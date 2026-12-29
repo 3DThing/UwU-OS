@@ -1,0 +1,4 @@
+[D-BUS Service]
+Name=org.freedesktop.impl.portal.desktop.uwu
+# Avoid synchronous GTK settings calls into the portal waiting for us.
+Exec=/usr/bin/env GTK_USE_PORTAL=0 /usr/lib/uwu-os/uwu-file-chooser

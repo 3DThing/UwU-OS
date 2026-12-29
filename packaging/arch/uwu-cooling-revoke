@@ -1,0 +1,3 @@
+#!/bin/sh
+# Revoke before suspend and again on resume, including hibernation.
+exec /usr/bin/rm -f -- /run/uwu-manual-*.grant

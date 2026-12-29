@@ -1,0 +1,1779 @@
+{
+  "page": 2721,
+  "minimum_window_width": 680,
+  "overview": 2722,
+  "desktop": 2958,
+  "header": 3334,
+  "local_collections": [
+    "VariableCollectionId:4"
+  ],
+  "actions": {
+    "2754": {
+      "type": "search"
+    },
+    "3326": {
+      "type": "close"
+    },
+    "3337": {
+      "type": "minimize"
+    },
+    "3339": {
+      "type": "maximize"
+    },
+    "7067": {
+      "type": "search"
+    },
+    "7119": {
+      "type": "close"
+    },
+    "7121": {
+      "type": "minimize"
+    },
+    "7123": {
+      "type": "maximize"
+    },
+    "6970": {
+      "type": "search"
+    },
+    "7022": {
+      "type": "close"
+    },
+    "7024": {
+      "type": "minimize"
+    },
+    "7026": {
+      "type": "maximize"
+    },
+    "6739": {
+      "type": "search"
+    },
+    "6791": {
+      "type": "close"
+    },
+    "6793": {
+      "type": "minimize"
+    },
+    "6795": {
+      "type": "maximize"
+    },
+    "6642": {
+      "type": "search"
+    },
+    "6694": {
+      "type": "close"
+    },
+    "6696": {
+      "type": "minimize"
+    },
+    "6698": {
+      "type": "maximize"
+    },
+    "6340": {
+      "type": "search"
+    },
+    "6392": {
+      "type": "close"
+    },
+    "6394": {
+      "type": "minimize"
+    },
+    "6396": {
+      "type": "maximize"
+    },
+    "6243": {
+      "type": "search"
+    },
+    "6295": {
+      "type": "close"
+    },
+    "6297": {
+      "type": "minimize"
+    },
+    "6299": {
+      "type": "maximize"
+    },
+    "6146": {
+      "type": "search"
+    },
+    "6198": {
+      "type": "close"
+    },
+    "6200": {
+      "type": "minimize"
+    },
+    "6202": {
+      "type": "maximize"
+    },
+    "6049": {
+      "type": "search"
+    },
+    "6101": {
+      "type": "close"
+    },
+    "6103": {
+      "type": "minimize"
+    },
+    "6105": {
+      "type": "maximize"
+    },
+    "5624": {
+      "type": "search"
+    },
+    "5676": {
+      "type": "close"
+    },
+    "5678": {
+      "type": "minimize"
+    },
+    "5680": {
+      "type": "maximize"
+    },
+    "5898": {
+      "type": "search"
+    },
+    "5901": {
+      "type": "close"
+    },
+    "5903": {
+      "type": "minimize"
+    },
+    "5905": {
+      "type": "maximize"
+    },
+    "5527": {
+      "type": "search"
+    },
+    "5579": {
+      "type": "close"
+    },
+    "5581": {
+      "type": "minimize"
+    },
+    "5583": {
+      "type": "maximize"
+    },
+    "5430": {
+      "type": "search"
+    },
+    "5482": {
+      "type": "close"
+    },
+    "5484": {
+      "type": "minimize"
+    },
+    "5486": {
+      "type": "maximize"
+    },
+    "5178": {
+      "type": "search"
+    },
+    "5230": {
+      "type": "close"
+    },
+    "5232": {
+      "type": "minimize"
+    },
+    "5234": {
+      "type": "maximize"
+    },
+    "5081": {
+      "type": "search"
+    },
+    "5133": {
+      "type": "close"
+    },
+    "5135": {
+      "type": "minimize"
+    },
+    "5137": {
+      "type": "maximize"
+    },
+    "4984": {
+      "type": "search"
+    },
+    "5036": {
+      "type": "close"
+    },
+    "5038": {
+      "type": "minimize"
+    },
+    "5040": {
+      "type": "maximize"
+    },
+    "4784": {
+      "type": "search"
+    },
+    "4836": {
+      "type": "close"
+    },
+    "4838": {
+      "type": "minimize"
+    },
+    "4840": {
+      "type": "maximize"
+    },
+    "4687": {
+      "type": "search"
+    },
+    "4739": {
+      "type": "close"
+    },
+    "4741": {
+      "type": "minimize"
+    },
+    "4743": {
+      "type": "maximize"
+    },
+    "3577": {
+      "type": "search"
+    },
+    "3629": {
+      "type": "close"
+    },
+    "3631": {
+      "type": "minimize"
+    },
+    "3633": {
+      "type": "maximize"
+    },
+    "3486": {
+      "type": "search"
+    },
+    "3538": {
+      "type": "close"
+    },
+    "3540": {
+      "type": "minimize"
+    },
+    "3542": {
+      "type": "maximize"
+    },
+    "3395": {
+      "type": "search"
+    },
+    "3447": {
+      "type": "close"
+    },
+    "3449": {
+      "type": "minimize"
+    },
+    "3451": {
+      "type": "maximize"
+    },
+    "2838": {
+      "type": "search"
+    },
+    "3328": {
+      "type": "close"
+    },
+    "3344": {
+      "type": "minimize"
+    },
+    "3346": {
+      "type": "maximize"
+    },
+    "3093": {
+      "type": "search"
+    },
+    "3332": {
+      "type": "close"
+    },
+    "3358": {
+      "type": "minimize"
+    },
+    "3360": {
+      "type": "maximize"
+    },
+    "2990": {
+      "type": "search"
+    },
+    "3330": {
+      "type": "close"
+    },
+    "3351": {
+      "type": "minimize"
+    },
+    "3353": {
+      "type": "maximize"
+    },
+    "3648": {
+      "type": "wifi"
+    },
+    "3709": {
+      "type": "bluetooth"
+    },
+    "5335": {
+      "type": "audio_device",
+      "endpoint": "output"
+    },
+    "5364": {
+      "type": "mute",
+      "endpoint": "output",
+      "muted": true
+    },
+    "5372": {
+      "type": "mute",
+      "endpoint": "output",
+      "muted": false
+    },
+    "5366": {
+      "type": "volume",
+      "endpoint": "output"
+    },
+    "5374": {
+      "type": "volume",
+      "endpoint": "output"
+    },
+    "5349": {
+      "type": "audio_device",
+      "endpoint": "input"
+    },
+    "5382": {
+      "type": "mute",
+      "endpoint": "input",
+      "muted": true
+    },
+    "5390": {
+      "type": "mute",
+      "endpoint": "input",
+      "muted": false
+    },
+    "5384": {
+      "type": "volume",
+      "endpoint": "input"
+    },
+    "5392": {
+      "type": "volume",
+      "endpoint": "input"
+    },
+    "6461": {
+      "type": "manage_layouts"
+    },
+    "6549": {
+      "type": "keyboard",
+      "change": {
+        "field": "options",
+        "value": "grp:alt_shift_toggle"
+      }
+    },
+    "6551": {
+      "type": "keyboard",
+      "change": {
+        "field": "options",
+        "value": "grp:ctrl_shift_toggle"
+      }
+    },
+    "6553": {
+      "type": "keyboard",
+      "change": {
+        "field": "options",
+        "value": "grp:win_space_toggle"
+      }
+    },
+    "6557": {
+      "type": "keyboard",
+      "change": {
+        "field": "delay",
+        "value": 500
+      }
+    },
+    "6559": {
+      "type": "keyboard",
+      "change": {
+        "field": "delay",
+        "value": 250
+      }
+    },
+    "6561": {
+      "type": "keyboard",
+      "change": {
+        "field": "delay",
+        "value": 750
+      }
+    },
+    "6563": {
+      "type": "keyboard",
+      "change": {
+        "field": "delay",
+        "value": 1000
+      }
+    },
+    "6567": {
+      "type": "keyboard",
+      "change": {
+        "field": "repeat",
+        "value": 25
+      }
+    },
+    "6569": {
+      "type": "keyboard",
+      "change": {
+        "field": "repeat",
+        "value": 15
+      }
+    },
+    "6571": {
+      "type": "keyboard",
+      "change": {
+        "field": "repeat",
+        "value": 35
+      }
+    },
+    "6573": {
+      "type": "keyboard",
+      "change": {
+        "field": "repeat",
+        "value": 50
+      }
+    },
+    "6477": {
+      "type": "keyboard",
+      "change": {
+        "field": "repeat",
+        "value": 0
+      }
+    },
+    "6479": {
+      "type": "keyboard",
+      "change": {
+        "field": "repeat",
+        "value": 25
+      }
+    },
+    "3657": {
+      "type": "wifi_devices"
+    },
+    "3726": {
+      "type": "bluetooth_devices"
+    },
+    "3711": {
+      "type": "bluetooth_devices"
+    },
+    "6446": {
+      "type": "add_layout"
+    },
+    "6448": {
+      "type": "manage_layouts"
+    },
+    "6453": {
+      "type": "manage_layouts"
+    },
+    "6457": {
+      "type": "manage_layouts"
+    },
+    "6463": {
+      "type": "capture_shortcut"
+    },
+    "6595": {
+      "type": "locale",
+      "locale": "ru_RU.UTF-8",
+      "region": false
+    },
+    "6597": {
+      "type": "locale",
+      "locale": "en_US.UTF-8",
+      "region": false
+    },
+    "6599": {
+      "type": "locale",
+      "locale": "de_DE.UTF-8",
+      "region": false
+    },
+    "6603": {
+      "type": "locale",
+      "locale": "ru_RU.UTF-8",
+      "region": true
+    },
+    "6605": {
+      "type": "locale",
+      "locale": "en_US.UTF-8",
+      "region": true
+    },
+    "6607": {
+      "type": "locale",
+      "locale": "de_DE.UTF-8",
+      "region": true
+    },
+    "4912": {
+      "type": "stage_size",
+      "width": 1920,
+      "height": 1080
+    },
+    "4914": {
+      "type": "stage_size",
+      "width": 1600,
+      "height": 900
+    },
+    "4916": {
+      "type": "stage_size",
+      "width": 1280,
+      "height": 720
+    },
+    "4947": {
+      "type": "cancel_size"
+    },
+    "4949": {
+      "type": "save_size"
+    }
+  },
+  "facts": {
+    "6820": {
+      "fact": "real_name"
+    },
+    "6821": {
+      "fact": "user"
+    },
+    "6819": {
+      "fact": "user_initial"
+    },
+    "6823": {
+      "fact": "user"
+    },
+    "7163": {
+      "fact": "hostname"
+    },
+    "7171": {
+      "fact": "hostname"
+    },
+    "7174": {
+      "fact": "architecture"
+    },
+    "7177": {
+      "fact": "cpu"
+    },
+    "7180": {
+      "fact": "memory"
+    },
+    "7183": {
+      "fact": "disk"
+    },
+    "7153": {
+      "fact": "session_version"
+    },
+    "7148": {
+      "fact": "session_version"
+    },
+    "7146": {
+      "fact": "theme"
+    },
+    "7159": {
+      "fact": "theme"
+    },
+    "7211": {
+      "fact": "hostname",
+      "prefix": "Имя компьютера: "
+    },
+    "7212": {
+      "fact": "architecture",
+      "prefix": "Архитектура: "
+    },
+    "7213": {
+      "fact": "cpu",
+      "prefix": "Процессор: "
+    },
+    "7214": {
+      "fact": "memory",
+      "prefix": "Память: "
+    },
+    "7215": {
+      "fact": "disk",
+      "prefix": "Накопитель: "
+    },
+    "7145": { "fact": "os_name" },
+    "7156": { "fact": "desktop" },
+    "7210": { "fact": "desktop", "prefix": "Графическое окружение: " },
+    "7208": {
+      "fact": "os_name",
+      "prefix": "ОС: "
+    },
+    "7209": {
+      "fact": "kernel",
+      "prefix": "Ядро: "
+    },
+    "4871": {
+      "fact": "display"
+    },
+    "4875": {
+      "fact": "refresh"
+    }
+  },
+  "audio": [
+    {
+      "page": 4951,
+      "endpoint": "output",
+      "device": 5339,
+      "track": 5367,
+      "fill": 5368,
+      "marker": 5369,
+      "percent": 5370,
+      "muted_percent": 5378,
+      "collection": "VariableCollectionId:8",
+      "normal_mode": "VariableCollectionId:8/mode1",
+      "muted_mode": "VariableCollectionId:8/mode2"
+    },
+    {
+      "page": 5048,
+      "endpoint": "input",
+      "device": 5353,
+      "track": 5385,
+      "fill": 5386,
+      "marker": 5387,
+      "percent": 5388,
+      "muted_percent": 5396,
+      "collection": "VariableCollectionId:9",
+      "normal_mode": "VariableCollectionId:9/mode1",
+      "muted_mode": "VariableCollectionId:9/mode2"
+    }
+  ],
+  "hide": [
+    3651,
+    3658,
+    3665,
+    3712,
+    3719,
+    3727,
+    5308,
+    5995,
+    5996,
+    6005,
+    6015,
+    5944,
+    5945,
+    5950,
+    6836,
+    6846,
+    7206,
+    5317,
+    5326,
+    5951,
+    5952,
+    5953,
+    5954,
+    5955,
+    5956,
+    5957,
+    5958,
+    5959,
+    5960,
+    5961,
+    5962,
+    5963,
+    5964,
+    5965,
+    5966,
+    5967,
+    5968,
+    5969,
+    5970,
+    5971,
+    5972,
+    5973,
+    5974,
+    5975,
+    5976,
+    5977,
+    5978,
+    5979,
+    5980,
+    5981,
+    5982,
+    5983,
+    5984,
+    5985,
+    5986,
+    5987,
+    5988,
+    5989
+  ],
+  "unavailable": "Этот параметр недоступен в текущей сессии UwU OS.",
+  "error_title": "Не удалось применить действие",
+  "done": "Настройки системы",
+  "wallpaper_title": "Выбрать обои",
+  "search_title": "Поиск по настройкам",
+  "no_data": "Недоступно",
+  "keyboard_defaults": {
+    "layouts": "us,ru",
+    "options": "",
+    "repeat_delay_ms": 200,
+    "repeat_rate": 25
+  },
+  "theme_title": "Импортировать тему",
+  "probes": [
+    {
+      "page": 3362,
+      "source": "wifi",
+      "labels": [
+        3647
+      ],
+      "values": {
+        "enabled": "Беспроводная сеть включена",
+        "disabled": "Беспроводная сеть выключена"
+      }
+    },
+    {
+      "page": 3544,
+      "source": "bluetooth",
+      "labels": [
+        3708
+      ],
+      "values": {
+        "yes": "Адаптер включён",
+        "no": "Адаптер выключен"
+      }
+    },
+    {
+      "page": 3453,
+      "source": "ethernet",
+      "labels": [
+        3685,
+        3695
+      ],
+      "values": {
+        "connected": "Кабель подключён",
+        "disconnected": "Кабель не подключён",
+        "unavailable": "Недоступно"
+      }
+    },
+    {
+      "page": 5591,
+      "source": "battery",
+      "labels": [
+        5768,
+        5769,
+        5772
+      ],
+      "values": {
+        "Charging": "Заряжается",
+        "Discharging": "Разряжается",
+        "Full": "Заряжена",
+        "Not charging": "Не заряжается"
+      }
+    },
+    {
+      "page": 5145,
+      "source": "audio_streams",
+      "labels": []
+    }
+  ],
+  "streams": [
+    {
+      "row": 5308,
+      "name": 5311,
+      "slider": 5312,
+      "track": 5313,
+      "fill": 5314,
+      "marker": 5315,
+      "level": 5316
+    },
+    {
+      "row": 5317,
+      "name": 5320,
+      "slider": 5321,
+      "track": 5322,
+      "fill": 5323,
+      "marker": 5324,
+      "level": 5325
+    },
+    {
+      "row": 5326,
+      "name": 5329,
+      "slider": 5330,
+      "track": 5331,
+      "fill": 5332,
+      "marker": 5333,
+      "level": 5334
+    }
+  ],
+  "connect": "Подключить",
+  "cancel": "Отмена",
+  "password": "Пароль сети",
+  "connected": "подключено",
+  "window_layout": {
+    "2722": {
+      "header": 3334,
+      "sidebar": [
+        2723,
+        2724
+      ],
+      "right": [
+        3326,
+        3337,
+        3339
+      ],
+      "center": [
+        2753,
+        2757,
+        2758,
+        2764,
+        2770,
+        2776,
+        2782,
+        2788,
+        2794,
+        2800
+      ],
+      "top": [
+        3334,
+        2725,
+        2754,
+        3326,
+        3337,
+        3339,
+        4612,
+        4615
+      ],
+      "left": [
+        2725,
+        4612,
+        4615
+      ],
+      "search": 2754
+    },
+    "7034": {
+      "header": 7035,
+      "sidebar": [
+        7036,
+        7037
+      ],
+      "right": [
+        7119,
+        7121,
+        7123
+      ],
+      "center": [
+        7066,
+        7137,
+        7160,
+        7167
+      ],
+      "top": [
+        7035,
+        7038,
+        7067,
+        7119,
+        7121,
+        7123,
+        7125,
+        7128
+      ],
+      "left": [
+        7038,
+        7125,
+        7128
+      ],
+      "search": 7067
+    },
+    "6937": {
+      "header": 6938,
+      "sidebar": [
+        6939,
+        6940
+      ],
+      "right": [
+        7022,
+        7024,
+        7026
+      ],
+      "center": [
+        6969,
+        7131,
+        7143,
+        7149
+      ],
+      "top": [
+        6938,
+        6941,
+        6970,
+        7022,
+        7024,
+        7026,
+        7028,
+        7031
+      ],
+      "left": [
+        6941,
+        7028,
+        7031
+      ],
+      "search": 6970
+    },
+    "6706": {
+      "header": 6707,
+      "sidebar": [
+        6708,
+        6709
+      ],
+      "right": [
+        6791,
+        6793,
+        6795
+      ],
+      "center": [
+        6738,
+        6809,
+        6832,
+        6836,
+        6846
+      ],
+      "top": [
+        6707,
+        6710,
+        6739,
+        6791,
+        6793,
+        6795,
+        6797,
+        6800
+      ],
+      "left": [
+        6710,
+        6797,
+        6800
+      ],
+      "search": 6739
+    },
+    "6609": {
+      "header": 6610,
+      "sidebar": [
+        6611,
+        6612
+      ],
+      "right": [
+        6694,
+        6696,
+        6698
+      ],
+      "center": [
+        6641,
+        6803,
+        6815,
+        6824,
+        6825
+      ],
+      "top": [
+        6610,
+        6613,
+        6642,
+        6694,
+        6696,
+        6698,
+        6700,
+        6703
+      ],
+      "left": [
+        6613,
+        6700,
+        6703
+      ],
+      "search": 6642
+    },
+    "6307": {
+      "header": 6308,
+      "sidebar": [
+        6309,
+        6310
+      ],
+      "right": [
+        6392,
+        6394,
+        6396
+      ],
+      "center": [
+        6339,
+        6434,
+        6515,
+        6520,
+        6525
+      ],
+      "top": [
+        6308,
+        6311,
+        6340,
+        6392,
+        6394,
+        6396,
+        6398,
+        6401
+      ],
+      "left": [
+        6311,
+        6398,
+        6401
+      ],
+      "search": 6340
+    },
+    "6210": {
+      "header": 6211,
+      "sidebar": [
+        6212,
+        6213
+      ],
+      "right": [
+        6295,
+        6297,
+        6299
+      ],
+      "center": [
+        6242,
+        6424,
+        6493,
+        6494
+      ],
+      "top": [
+        6211,
+        6214,
+        6243,
+        6295,
+        6297,
+        6299,
+        6301,
+        6304
+      ],
+      "left": [
+        6214,
+        6301,
+        6304
+      ],
+      "search": 6243
+    },
+    "6113": {
+      "header": 6114,
+      "sidebar": [
+        6115,
+        6116
+      ],
+      "right": [
+        6198,
+        6200,
+        6202
+      ],
+      "center": [
+        6145,
+        6414,
+        6474,
+        6481,
+        6485,
+        6489
+      ],
+      "top": [
+        6114,
+        6117,
+        6146,
+        6198,
+        6200,
+        6202,
+        6204,
+        6207
+      ],
+      "left": [
+        6117,
+        6204,
+        6207
+      ],
+      "search": 6146
+    },
+    "6016": {
+      "header": 6017,
+      "sidebar": [
+        6018,
+        6019
+      ],
+      "right": [
+        6101,
+        6103,
+        6105
+      ],
+      "center": [
+        6048,
+        6404,
+        6444,
+        6448,
+        6453,
+        6457,
+        6463,
+        6467
+      ],
+      "top": [
+        6017,
+        6020,
+        6049,
+        6101,
+        6103,
+        6105,
+        6107,
+        6110
+      ],
+      "left": [
+        6020,
+        6107,
+        6110
+      ],
+      "search": 6049
+    },
+    "5591": {
+      "header": 5592,
+      "sidebar": [
+        5593,
+        5594
+      ],
+      "right": [
+        5676,
+        5678,
+        5680
+      ],
+      "center": [
+        5623,
+        5704,
+        5764,
+        5773,
+        5990
+      ],
+      "top": [
+        5592,
+        5595,
+        5624,
+        5676,
+        5678,
+        5680,
+        5682,
+        5685
+      ],
+      "left": [
+        5595,
+        5682,
+        5685
+      ],
+      "search": 5624
+    },
+    "5865": {
+      "header": 5866,
+      "sidebar": [
+        5867,
+        5868
+      ],
+      "right": [
+        5901,
+        5903,
+        5905
+      ],
+      "center": [
+        5897,
+        5913,
+        5940
+      ],
+      "top": [
+        5866,
+        5869,
+        5898,
+        5901,
+        5903,
+        5905,
+        5907,
+        5910
+      ],
+      "left": [
+        5869,
+        5907,
+        5910
+      ],
+      "search": 5898
+    },
+    "5494": {
+      "header": 5495,
+      "sidebar": [
+        5496,
+        5497
+      ],
+      "right": [
+        5579,
+        5581,
+        5583
+      ],
+      "center": [
+        5526,
+        5696,
+        5740,
+        5741
+      ],
+      "top": [
+        5495,
+        5498,
+        5527,
+        5579,
+        5581,
+        5583,
+        5585,
+        5588
+      ],
+      "left": [
+        5498,
+        5585,
+        5588
+      ],
+      "search": 5527
+    },
+    "5397": {
+      "header": 5398,
+      "sidebar": [
+        5399,
+        5400
+      ],
+      "right": [
+        5482,
+        5484,
+        5486
+      ],
+      "center": [
+        5429,
+        5688,
+        5712,
+        5713,
+        5735
+      ],
+      "top": [
+        5398,
+        5401,
+        5430,
+        5482,
+        5484,
+        5486,
+        5488,
+        5491
+      ],
+      "left": [
+        5401,
+        5488,
+        5491
+      ],
+      "search": 5430
+    },
+    "5145": {
+      "header": 5146,
+      "sidebar": [
+        5147,
+        5148
+      ],
+      "right": [
+        5230,
+        5232,
+        5234
+      ],
+      "center": [
+        5177,
+        5258,
+        5306
+      ],
+      "top": [
+        5146,
+        5149,
+        5178,
+        5230,
+        5232,
+        5234,
+        5236,
+        5239
+      ],
+      "left": [
+        5149,
+        5236,
+        5239
+      ],
+      "search": 5178
+    },
+    "5048": {
+      "header": 5049,
+      "sidebar": [
+        5050,
+        5051
+      ],
+      "right": [
+        5133,
+        5135,
+        5137
+      ],
+      "center": [
+        5080,
+        5250,
+        5274,
+        5349,
+        5379
+      ],
+      "top": [
+        5049,
+        5052,
+        5081,
+        5133,
+        5135,
+        5137,
+        5139,
+        5142
+      ],
+      "left": [
+        5052,
+        5139,
+        5142
+      ],
+      "search": 5081
+    },
+    "4951": {
+      "header": 4952,
+      "sidebar": [
+        4953,
+        4954
+      ],
+      "right": [
+        5036,
+        5038,
+        5040
+      ],
+      "center": [
+        4983,
+        5242,
+        5266,
+        5335,
+        5361
+      ],
+      "top": [
+        4952,
+        4955,
+        4984,
+        5036,
+        5038,
+        5040,
+        5042,
+        5045
+      ],
+      "left": [
+        4955,
+        5042,
+        5045
+      ],
+      "search": 4984
+    },
+    "4751": {
+      "header": 4752,
+      "sidebar": [
+        4753,
+        4754
+      ],
+      "right": [
+        4836,
+        4838,
+        4840
+      ],
+      "center": [
+        4783,
+        4854,
+        4888,
+        4897
+      ],
+      "top": [
+        4752,
+        4755,
+        4784,
+        4836,
+        4838,
+        4840,
+        4842,
+        4845
+      ],
+      "left": [
+        4755,
+        4842,
+        4845
+      ],
+      "search": 4784
+    },
+    "4654": {
+      "header": 4655,
+      "sidebar": [
+        4656,
+        4657
+      ],
+      "right": [
+        4739,
+        4741,
+        4743
+      ],
+      "center": [
+        4686,
+        4848,
+        4860,
+        4867,
+        4885
+      ],
+      "top": [
+        4655,
+        4658,
+        4687,
+        4739,
+        4741,
+        4743,
+        4745,
+        4748
+      ],
+      "left": [
+        4658,
+        4745,
+        4748
+      ],
+      "search": 4687
+    },
+    "3544": {
+      "header": 3545,
+      "sidebar": [
+        3546,
+        3547
+      ],
+      "right": [
+        3629,
+        3631,
+        3633
+      ],
+      "center": [
+        3576,
+        3696,
+        3704,
+        3711,
+        3712,
+        3719,
+        3726,
+        3727
+      ],
+      "top": [
+        3545,
+        3548,
+        3577,
+        3629,
+        3631,
+        3633,
+        4648,
+        4651
+      ],
+      "left": [
+        3548,
+        4648,
+        4651
+      ],
+      "search": 3577
+    },
+    "3453": {
+      "header": 3454,
+      "sidebar": [
+        3455,
+        3456
+      ],
+      "right": [
+        3538,
+        3540,
+        3542
+      ],
+      "center": [
+        3485,
+        3672,
+        3680,
+        3681,
+        3686,
+        3687
+      ],
+      "top": [
+        3454,
+        3457,
+        3486,
+        3538,
+        3540,
+        3542,
+        4642,
+        4645
+      ],
+      "left": [
+        3457,
+        4642,
+        4645
+      ],
+      "search": 3486
+    },
+    "3362": {
+      "header": 3363,
+      "sidebar": [
+        3364,
+        3365
+      ],
+      "right": [
+        3447,
+        3449,
+        3451
+      ],
+      "center": [
+        3394,
+        3635,
+        3643,
+        3650,
+        3651,
+        3657,
+        3658,
+        3665
+      ],
+      "top": [
+        3363,
+        3366,
+        3395,
+        3447,
+        3449,
+        3451,
+        4636,
+        4639
+      ],
+      "left": [
+        3366,
+        4636,
+        4639
+      ],
+      "search": 3395
+    },
+    "2806": {
+      "header": 3341,
+      "sidebar": [
+        2807,
+        2808
+      ],
+      "right": [
+        3328,
+        3344,
+        3346
+      ],
+      "center": [
+        2837,
+        2890,
+        2940,
+        2941,
+        2948,
+        3164,
+        3188
+      ],
+      "top": [
+        3341,
+        2809,
+        2838,
+        3328,
+        3344,
+        3346,
+        4618,
+        4621
+      ],
+      "left": [
+        2809,
+        4618,
+        4621
+      ],
+      "search": 2838
+    },
+    "3061": {
+      "header": 3355,
+      "sidebar": [
+        3062,
+        3063
+      ],
+      "right": [
+        3332,
+        3358,
+        3360
+      ],
+      "center": [
+        3092,
+        3096,
+        3146,
+        3147,
+        3154,
+        3180,
+        3240,
+        3160,
+        3241,
+        3255
+      ],
+      "top": [
+        3355,
+        3064,
+        3093,
+        3332,
+        3358,
+        3360,
+        4630,
+        4633
+      ],
+      "left": [
+        3064,
+        4630,
+        4633
+      ],
+      "search": 3093
+    },
+    "2958": {
+      "header": 3348,
+      "sidebar": [
+        2959,
+        2960
+      ],
+      "right": [
+        3330,
+        3351,
+        3353
+      ],
+      "center": [
+        2989,
+        2993,
+        3043,
+        3044,
+        3051,
+        3172,
+        3195,
+        3230
+      ],
+      "top": [
+        3348,
+        2961,
+        2990,
+        3330,
+        3351,
+        3353,
+        4624,
+        4627
+      ],
+      "left": [
+        2961,
+        4624,
+        4627
+      ],
+      "search": 2990
+    }
+  },
+  "network_pages": [
+    {
+      "page": 3362,
+      "kind": "wifi",
+      "rows": [
+        {
+          "row": 3651,
+          "name": 3654,
+          "detail": 3655,
+          "button": null,
+          "group": "connected"
+        },
+        {
+          "row": 3658,
+          "name": 3661,
+          "detail": 3662,
+          "button": 3664,
+          "group": "available"
+        },
+        {
+          "row": 3665,
+          "name": 3668,
+          "detail": 3669,
+          "button": 3671,
+          "group": "available"
+        }
+      ]
+    },
+    {
+      "page": 3544,
+      "kind": "bluetooth",
+      "rows": [
+        {
+          "row": 3712,
+          "name": 3715,
+          "detail": 3716,
+          "button": 3718,
+          "group": "paired"
+        },
+        {
+          "row": 3719,
+          "name": 3722,
+          "detail": 3723,
+          "button": 3725,
+          "group": "paired"
+        },
+        {
+          "row": 3727,
+          "name": 3730,
+          "detail": 3731,
+          "button": 3733,
+          "group": "available"
+        }
+      ]
+    }
+  ],
+  "paired": "Сопряжено",
+  "open_network": "Открытая сеть",
+  "disconnect": "Отключить",
+  "pair": "Сопрячь",
+  "keyboard_slots": {
+    "rows": [
+      6448,
+      6453,
+      6457
+    ],
+    "codes": [
+      6450,
+      6455,
+      6459
+    ],
+    "names": [
+      6451,
+      6456,
+      6460
+    ],
+    "shortcut_labels": [
+      6465,
+      6498
+    ],
+    "delay_label": 6483,
+    "rate_label": 6487,
+    "extra_visible": "VariableID:41",
+    "positions": [
+      [
+        "VariableID:59",
+        365,
+        423
+      ],
+      [
+        "VariableID:60",
+        434,
+        492
+      ]
+    ],
+    "repeat_collection": "VariableCollectionId:14",
+    "repeat_on": "VariableCollectionId:14/mode1",
+    "repeat_off": "VariableCollectionId:14/mode2",
+    "delay_unit": "мс",
+    "rate_unit": "символов/с",
+    "shortcut_title": "Смена раскладки",
+    "shortcut_hint": "Введите своё сочетание и нажмите «Сохранить».",
+    "shortcut_placeholder": "Например, Ctrl+Alt+K",
+    "shortcut_save": "Сохранить",
+    "shortcut_invalid": "Введите сочетание с клавишей, например Ctrl+Alt+K.",
+    "layout_title": "Добавить раскладку",
+    "remove_title": "Выберите раскладку для удаления",
+    "limit": "XKB поддерживает от одной до четырёх раскладок.",
+    "presets": [
+      {
+        "name": "Alt + Shift",
+        "option": "grp:alt_shift_toggle"
+      },
+      {
+        "name": "Ctrl + Shift",
+        "option": "grp:ctrl_shift_toggle"
+      },
+      {
+        "name": "Super + Space",
+        "option": "grp:win_space_toggle"
+      }
+    ]
+  },
+  "locale_missing": "В системе отсутствует локаль",
+  "display_size_label": 4871,
+  "display_page": 4654,
+  "size_confirmation": 4944,
+  "size_confirmation_text": 4946,
+  "resize_confirmation": "Сохранить размер окна вложенной сессии UwU OS?"
+}

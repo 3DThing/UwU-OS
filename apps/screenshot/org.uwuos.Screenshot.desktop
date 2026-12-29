@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=UwU Screenshot
+Comment=Capture the UwU OS session
+Comment[ru]=Снимки и запись экрана UwU OS
+Exec=uwu-screenshot
+Icon=org.uwuos.Screenshot
+Categories=Utility;
+Keywords=screenshot;capture;video;
+Keywords[ru]=скриншот;снимок;запись экрана;
+Terminal=false
+NoDisplay=true

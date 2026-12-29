@@ -1,0 +1,110 @@
+{
+  "scheme": "dark",
+  "surface": [
+    17,
+    36,
+    57
+  ],
+  "on_surface": [
+    178,
+    213,
+    237
+  ],
+  "accent": [
+    128,
+    197,
+    243
+  ],
+  "on_accent": [
+    17,
+    36,
+    57
+  ],
+  "panel_surface": [
+    20,
+    44,
+    67
+  ],
+  "panel_ink": [
+    178,
+    213,
+    237
+  ],
+  "wallpaper": "../WallPaper/DarkBlue.png",
+  "notifications": {
+    "palette": {
+      "surface": [
+        20,
+        44,
+        67
+      ],
+      "text": [
+        178,
+        213,
+        237
+      ],
+      "muted": [
+        145,
+        178,
+        203
+      ],
+      "body": [
+        145,
+        178,
+        203
+      ],
+      "border": [
+        52,
+        85,
+        110
+      ],
+      "icon": [
+        36,
+        74,
+        101
+      ],
+      "close": [
+        38,
+        63,
+        85
+      ],
+      "action": [
+        49,
+        83,
+        110
+      ],
+      "accent": [
+        128,
+        197,
+        243
+      ],
+      "success": [
+        121,
+        199,
+        155
+      ],
+      "warning": [
+        216,
+        169,
+        115
+      ],
+      "error": [
+        230,
+        139,
+        153
+      ],
+      "warning_surface": [
+        58,
+        48,
+        56
+      ],
+      "error_surface": [
+        61,
+        40,
+        52
+      ]
+    }
+  },
+  "name": "DarkOcean",
+  "cursor_theme": "/usr/share/icons/Colloid-Pastel-cursors-dark"
+}

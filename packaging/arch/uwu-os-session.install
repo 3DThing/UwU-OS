@@ -1,0 +1,7 @@
+post_upgrade() {
+    # The pre-transaction hook releases hardware before replacing the worker.
+    # Run even on the first upgrade from packages without a post-transaction hook.
+    if [ -d /run/systemd/system ] && [ -s /var/lib/uwu-cooling/curves.json ] && ! systemd-detect-virt --quiet --chroot; then
+        systemctl daemon-reload && systemctl --job-mode=fail start uwu-cooling-load.service
+    fi
+}

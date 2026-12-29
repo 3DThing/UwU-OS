@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<policyconfig>
+  <vendor>UwU OS</vendor>
+  <action id="org.uwuos.cooling.apply">
+    <description>Change fan control</description>
+    <description xml:lang="ru">Управление охлаждением</description>
+    <message>Administrator authentication is required to change the system fan profile.</message>
+    <message xml:lang="ru">Подтвердите изменение охлаждения. Для ручного режима разрешение действует до сна или выхода из сеанса.</message>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/uwu-os/uwu-cooling-apply</annotate>
+  </action>
+  <action id="org.uwuos.cooling.manual">
+    <description>Adjust temporary fan speed</description>
+    <description xml:lang="ru">Ручная регулировка охлаждения</description>
+    <message>Adjust fan speed with an existing session grant.</message>
+    <message xml:lang="ru">Регулировка скорости по разрешению текущего сеанса.</message>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>yes</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/uwu-os/uwu-cooling-manual</annotate>
+  </action>
+</policyconfig>

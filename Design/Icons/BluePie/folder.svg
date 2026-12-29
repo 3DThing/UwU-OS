@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Папка</title>
+  <rect x="3" y="12" width="42" height="28" rx="6" fill="#5b9fcf"/>
+  <path d="M3 23c0-3.3 2.7-6 6-6h10c3.4 0 5.3-1.6 7.5-4.1l1.9-2.2A7.8 7.8 0 0 1 34.3 8H39a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6z"
+        fill="#97d3f1"/>
+</svg>

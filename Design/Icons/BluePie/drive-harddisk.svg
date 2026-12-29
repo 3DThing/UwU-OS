@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Жёсткий диск</title>
+  <rect x="7" y="5" width="34" height="38" rx="6" fill="#315a81"/>
+  <rect x="9.5" y="7.5" width="29" height="28.5" rx="3.5" fill="#97d3f1"/>
+  <circle cx="23" cy="21" r="10" fill="#5b9fcf"/>
+  <circle cx="23" cy="21" r="3" fill="#e5f6ff"/>
+  <path d="m33 29-8-4" fill="none" stroke="#315a81" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="33" cy="29" r="2.5" fill="#315a81"/>
+  <circle cx="33" cy="39.5" r="1.5" fill="#e5f6ff"/>
+</svg>

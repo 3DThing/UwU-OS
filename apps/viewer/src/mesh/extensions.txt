@@ -1,0 +1,5 @@
+step stp p21 iges igs brep rle bin wrl vrml
+3d 3ds 3mf ac ac3d acc amf ase ask assbin b3d blend bsp bvh cob csm dae dxf enff
+fbx glb gltf hmp ifc ifczip iqm irr irrmesh lwo lws lxo md2 md3 md5anim md5camera
+md5mesh mdc mdl mesh xml mot ms3d ndo nff obj off ogex pk3 ply pmx prj q3o q3s raw
+scn sib smd stl ter uc vrm vta x x3d x3db xgl zae zgl

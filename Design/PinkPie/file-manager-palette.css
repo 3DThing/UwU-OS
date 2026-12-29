@@ -1,0 +1,9 @@
+/* Derive secondary tokens when a DE theme supplies only its base palette. */
+@define-color files_muted @files_ink;
+@define-color files_outline mix(@files_surface, @files_ink, 0.21);
+@define-color files_control mix(@files_chrome, @files_accent, 0.13);
+@define-color files_selected mix(@files_surface, @files_accent, 0.26);
+@define-color files_tile mix(@files_surface, @files_accent, 0.10);
+@define-color files_window_button @files_surface;
+@define-color files_close_button @files_selected;
+@define-color files_window_glyph @files_ink;

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+<g color="#973b68" stroke="currentColor" stroke-width="9" stroke-linecap="round" fill="none">
+<path fill="currentColor" stroke="none" d="M17 70Q17 56 31 56H44L72 33Q84 24 84 41V119Q84 136 72 127L44 104H31Q17 104 17 90Z"/>
+<path d="M99 68Q108 80 99 92" id="step0" opacity="1" />
+<path d="M114 55Q133 80 114 105" id="step1" opacity="1" />
+<path d="M128 42Q158 80 128 118" id="step2" opacity="0.22" />
+<path d="M105 64L137 96M137 64L105 96" id="mute" opacity="0"/>
+</g>
+</svg>

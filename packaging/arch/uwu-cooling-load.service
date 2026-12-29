@@ -1,0 +1,15 @@
+[Unit]
+Description=Apply saved UwU cooling curves to detected controllers
+ConditionPathExists=/var/lib/uwu-cooling/curves.json
+After=systemd-udev-trigger.service systemd-modules-load.service cpu-cooling.service fancontrol.service mbpfan.service macfanctld.service
+Conflicts=sleep.target
+Before=sleep.target
+
+[Service]
+Type=exec
+ExecStart=/usr/lib/uwu-os/uwu-cooling-apply --load-curves
+ProtectSystem=full
+ProtectHome=yes
+NoNewPrivileges=yes
+PrivateTmp=yes
+RestrictAddressFamilies=AF_UNIX

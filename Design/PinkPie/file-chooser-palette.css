@@ -1,0 +1,11 @@
+/* PinkPie paint tokens; other themes inherit their own semantic colors. */
+@define-color chooser_surface #fff8f8;
+@define-color chooser_chrome #fae7eb;
+@define-color chooser_ink #642c38;
+@define-color chooser_control #f7dde2;
+@define-color chooser_selected #f5c7d1;
+@define-color chooser_outline #e8c2ca;
+@define-color chooser_row #fdf4f5;
+@define-color chooser_accent #a13c59;
+@define-color chooser_on_accent #ffffff;
+@define-color chooser_focus @chooser_accent;

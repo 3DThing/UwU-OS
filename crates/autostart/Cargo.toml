@@ -1,0 +1,7 @@
+[package]
+name = "uwu-autostart"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gio = "0.18"

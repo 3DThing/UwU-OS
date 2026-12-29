@@ -1,0 +1,9 @@
+[package]
+name = "uwu-power-apply"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+uwu-preferences = { path = "../../crates/preferences" }
+serde_json = "1"
+tempfile = "3"

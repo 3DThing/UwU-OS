@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=System Settings
+Name[ru]=Настройки системы
+Exec=uwu-settings
+Icon=preferences-system
+Categories=Settings;System;
+Keywords=settings;system;настройки;система;

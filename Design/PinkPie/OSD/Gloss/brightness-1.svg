@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+<g stroke-linecap="round" stroke-linejoin="round"><defs><linearGradient id="p011" x2="0" y2="1"><stop stop-color="#ffb9c7"/><stop offset="1" stop-color="#fa6597"/></linearGradient></defs>
+<g transform="rotate(0 80 80)"><rect x="74" y="10" width="12" height="22" rx="6" fill="url(#p011)" stroke="#80364f" stroke-width="4"/>
+</g><g transform="rotate(45 80 80)"><rect x="74" y="10" width="12" height="22" rx="6" fill="url(#p011)" stroke="#80364f" stroke-width="4"/>
+</g><g transform="rotate(90 80 80)"><rect x="74" y="10" width="12" height="22" rx="6" fill="url(#p011)" stroke="#80364f" stroke-width="4"/>
+</g><g transform="rotate(135 80 80)"><rect x="74" y="10" width="12" height="22" rx="6" fill="url(#p011)" stroke="#80364f" stroke-width="4"/>
+</g><g transform="rotate(180 80 80)"><rect x="74" y="10" width="12" height="22" rx="6" fill="url(#p011)" stroke="#80364f" stroke-width="4"/>
+</g><g transform="rotate(225 80 80)"><rect x="74" y="10" width="12" height="22" rx="6" fill="url(#p011)" stroke="#80364f" stroke-width="4"/>
+</g><g transform="rotate(270 80 80)"><rect x="74" y="10" width="12" height="22" rx="6" fill="url(#p011)" stroke="#80364f" stroke-width="4"/>
+</g><g transform="rotate(315 80 80)"><rect x="74" y="10" width="12" height="22" rx="6" fill="url(#p011)" stroke="#80364f" stroke-width="4"/>
+</g><clipPath id="cp011"><circle cx="80" cy="80" r="36"/></clipPath><circle cx="80" cy="80" r="38" fill="#ffb9c7" opacity=".22"/><g clip-path="url(#cp011)"><path d="M38 92q21 -11 42 0t42 0v90H38Z" fill="url(#p011)" stroke="none" stroke-width="0"/>
+</g><circle cx="80" cy="80" r="38" fill="none" stroke="#80364f" stroke-width="6"/><path d="M55 72Q59 60 72 55" fill="none" stroke="#fff6f5" stroke-width="6"/>
+<g transform="translate(130 59) scale(0.7)"><path d="M0 -11Q2 -2 10 0Q2 2 0 11Q-2 2 -10 0Q-2 -2 0 -11" fill="#ffb9c7" stroke="#80364f" stroke-width="1.4"/>
+</g><g transform="translate(30 101) scale(0.5)"><path d="M0 -11Q2 -2 10 0Q2 2 0 11Q-2 2 -10 0Q-2 -2 0 -11" fill="#ffb9c7" stroke="#80364f" stroke-width="1.4"/>
+</g></g>
+</svg>

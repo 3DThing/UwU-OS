@@ -1,0 +1,55 @@
+/* The file chooser uses semantic theme colors. */
+@define-color chooser_surface @theme_bg_color;
+@define-color chooser_ink @theme_fg_color;
+@define-color chooser_chrome @theme_bg_color;
+@define-color chooser_accent @theme_selected_bg_color;
+@define-color chooser_on_accent @theme_selected_fg_color;
+@define-color chooser_control mix(@chooser_chrome,@chooser_accent,0.12);
+@define-color chooser_selected mix(@chooser_surface,@chooser_accent,0.24);
+@define-color chooser_outline mix(@chooser_surface,@chooser_ink,0.20);
+@define-color chooser_row mix(@chooser_surface,@chooser_chrome,0.35);
+@define-color chooser_muted mix(@chooser_ink,@chooser_surface,0.20);
+@define-color chooser_focus @chooser_accent;
+.chooser-window, .chooser-window decoration { background: transparent; box-shadow: none; border: 0; }
+.chooser-card, .chooser-replace-frame { background: @chooser_surface; color: @chooser_ink; border: 0; border-radius: 24px; font-family: "Noto Sans", sans-serif; font-size: 13px; }
+.chooser-replace-frame { border-radius: 20px; }
+.chooser-card label, .chooser-replace-frame label { color: @chooser_ink; }
+.chooser-header { background: @chooser_chrome; border-radius: 24px 24px 0 0; min-height: 58px; padding: 0 18px; }
+.chooser-title { font-size: 15px; font-weight: 700; }
+.chooser-card { background: @chooser_chrome; }
+.chooser-sidebar { background: @chooser_chrome; padding: 10px; }
+.chooser-section { font-weight: 600; font-size: 11px; margin: 3px 8px; }
+.chooser-card button, .chooser-card entry, .chooser-card combobox button, .chooser-replace-frame button { background: @chooser_control; background-image: none; border: 1px solid transparent; box-shadow: none; text-shadow: none; color: @chooser_ink; border-radius: 18px; padding: 4px 12px; min-height: 27px; }
+.chooser-card button:hover, .chooser-card button:active, .chooser-replace-frame button:hover { background: @chooser_selected; }
+.chooser-card button:disabled { opacity: 0.55; }
+.chooser-card button:focus, .chooser-card entry:focus, .chooser-replace-frame button:focus { outline: 2px solid @chooser_focus; outline-offset: -2px; }
+.chooser-navigation { background: @chooser_control; border-radius: 18px; }
+.chooser-card .chooser-nav-button { background: transparent; min-width: 22px; padding: 4px 5px; min-height: 28px; }
+.chooser-card .chooser-close { min-width: 29px; min-height: 29px; padding: 0; }
+.chooser-card .chooser-place { background: transparent; padding: 3px 7px; font-weight: 400; border-radius: 12px; }
+.chooser-card .chooser-place:hover, .chooser-card .chooser-place:focus { background: @chooser_selected; }
+.chooser-scroll { border: 0; border-radius: 14px; background: @chooser_surface; padding: 4px; }
+.chooser-files.view { color: @chooser_ink; background: @chooser_surface; border-radius: 10px; }
+.chooser-files.view:selected, .chooser-files.view:selected:focus { color: @chooser_ink; background: @chooser_selected; }
+.chooser-files header button { background: @chooser_surface; border-radius: 0; font-size: 12px; font-weight: 600; padding: 4px 8px; min-height: 22px; }
+.chooser-field-label { font-size: 11px; font-weight: 600; }
+.chooser-card .chooser-filename, .chooser-card .chooser-format button { background: @chooser_control; border-radius: 10px; }
+.chooser-card .chooser-primary, .chooser-replace-frame .chooser-primary { color: @chooser_on_accent; background: @chooser_accent; border-radius: 22px; min-width: 110px; font-weight: 700; }
+.chooser-card .chooser-primary:hover, .chooser-replace-frame .chooser-primary:hover { background: mix(@chooser_accent,@chooser_ink,0.12); }
+.chooser-card .chooser-secondary { min-width: 76px; font-weight: 600; }
+.chooser-replace-frame .chooser-outline { background: @chooser_surface; color: @chooser_accent; min-width: 72px; border-radius: 22px; font-weight: 600; }
+.chooser-replace-title { font-size: 20px; font-weight: 700; }
+.chooser-replace-message { font-size: 13px; }
+.chooser-error { color: @chooser_accent; font-weight: 600; }
+
+.chooser-card .chooser-primary label, .chooser-replace-frame .chooser-primary label { color: @chooser_on_accent; }
+.chooser-card .chooser-header entry { min-height: 28px; border-radius: 19px; }
+.chooser-card .chooser-header .chooser-close { border-radius: 50%; }
+.chooser-card .chooser-tool { background: transparent; padding: 2px 8px; min-width: 16px; min-height: 24px; border-radius: 10px; font-weight: 500; }
+.chooser-card .chooser-tool:hover, .chooser-card .chooser-nav-button:hover { background: @chooser_selected; }
+.chooser-card .chooser-place image, .chooser-card .chooser-tool image { color: @chooser_accent; }
+.chooser-card .chooser-secondary { background: transparent; color: @chooser_accent; }
+.chooser-card .chooser-secondary:hover { background: @chooser_control; }
+.chooser-card entry selection { background: @chooser_accent; color: @chooser_on_accent; }
+.chooser-card .chooser-secondary label, .chooser-replace-frame .chooser-outline label { color: @chooser_accent; }
+.chooser-card .chooser-primary:focus, .chooser-replace-frame .chooser-primary:focus { outline-color: @chooser_on_accent; outline-offset: -4px; }

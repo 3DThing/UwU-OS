@@ -1,0 +1,112 @@
+pkgname=uwu-os-session
+pkgver=0.1.0
+pkgrel=82
+install=uwu-os-session.install
+pkgdesc='UwU OS desktop session for a Wayland display manager'
+arch=('x86_64')
+depends=('accountsservice' 'libxcrypt' 'upower' 'iproute2' 'util-linux' 'fontconfig' 'gsettings-desktop-schemas' 'assimp' 'opencascade' 'libepoxy' 'glycin>=2' 'libnotify' 'dbus' 'seatd' 'libdrm' 'systemd' 'systemd-libs' 'polkit' 'gtk3' 'udisks2' 'vte3>=0.76' 'libglvnd' 'mesa' 'libinput' 'libpulse' 'libxkbcommon' 'noto-fonts' 'sudo' 'pam' 'pipewire' 'gst-plugin-pipewire' 'gst-plugins-base' 'gst-plugins-good' 'gst-plugins-ugly' 'gst-libav' 'x264' 'xdg-utils' 'xdg-desktop-portal' 'xdg-desktop-portal-gtk' 'xdg-terminal-exec' 'brightnessctl' 'playerctl' 'ffmpegthumbnailer' 'xorg-xwayland')
+optdepends=('screenfetch: system summary in Paw Desktop'
+            'openssh: SSH profiles in Murmur'
+            'networkmanager: Wi-Fi and network management'
+            'nm-connection-editor: enterprise Wi-Fi profiles and certificates'
+            'bluez: Bluetooth management'
+            'power-profiles-daemon: power profiles'
+            'gvfs: network files and FUSE integration'
+            'gvfs-smb: SMB network locations')
+makedepends=('pkgconf' 'wayland' 'libx11' 'libxcb' 'xorgproto' 'glm' 'rust')
+# makepkg's debug RUSTFLAGS split remap paths containing spaces.
+options=('!lto' '!debug')
+
+build() {
+    cd "$startdir/../.."
+    # Export an immutable archive revision or identify a local checkout.
+    # Cargo tracks option_env! changes and recompiles the executable.
+    if git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+        UWU_BUILD_REVISION=$(git rev-parse HEAD)
+        if [[ -n $(git status --porcelain --untracked-files=normal) ]]; then
+            UWU_BUILD_REVISION="$UWU_BUILD_REVISION-dirty"
+        fi
+    fi
+    export UWU_BUILD_REVISION="${UWU_BUILD_REVISION:-unknown}"
+    make -C apps/viewer/native OUTPUT="$srcdir/libuwu-viewer-mesh.so"
+    UWU_VIEWER_EXTERNAL_MODULE=1 cargo build --workspace --release --locked
+    gcc -shared -fPIC -O2 -Wall -Wextra $(pkg-config --cflags gtk+-3.0) \
+        -o "$startdir/libuwu-gtk-theme.so" "$startdir/../../modules/gtk-theme/libuwu-gtk-theme.c" \
+        $(pkg-config --libs gtk+-3.0)
+    gcc $CPPFLAGS $CFLAGS $(pkg-config --cflags gtk+-3.0) \
+        -o "$srcdir/uwu-sudo-askpass" "$startdir/../../apps/sudo-askpass/main.c" \
+        $LDFLAGS $(pkg-config --libs gtk+-3.0)
+    gcc $CPPFLAGS $CFLAGS -O2 -Wall -Wextra $(pkg-config --cflags gtk+-3.0 polkit-agent-1) \
+        -o "$srcdir/uwu-polkit-agent" "$startdir/../../apps/polkit-agent/main.c" \
+        $LDFLAGS $(pkg-config --libs gtk+-3.0 polkit-agent-1)
+    gcc $CPPFLAGS $CFLAGS -O2 -Wall -Wextra -Werror \
+        -o "$srcdir/uwu-lock-auth" "$startdir/../../apps/session-lock/main.c" \
+        $LDFLAGS -lpam
+}
+
+package() {
+    local project="$startdir/../.."
+    local binaries="${CARGO_TARGET_DIR:-$project/target}/release"
+    install -d "$pkgdir/usr/lib/uwu-os" "$pkgdir/usr/share/uwu-os/Design"
+    for binary in uwu-power-apply uwu-session uwu-system-monitor uwu-files uwu-file-chooser uwu-settings uwu-cooling-apply uwu-cooling-manual uwu-cooling-curves uwu-cooling-worker uwu-terminal uwu-viewer uwu-screenshot; do
+        install -m755 "$binaries/$binary" "$pkgdir/usr/lib/uwu-os/$binary"
+    done
+    local units="$pkgdir/usr/lib/systemd/system"
+    install -Dm644 -t "$units" "$startdir"/uwu-cooling-{load,resume}.service
+    install -d "$units/multi-user.target.wants" "$units/sleep.target.wants"
+    ln -s ../uwu-cooling-load.service "$units/multi-user.target.wants/uwu-cooling-load.service"
+    ln -s ../uwu-cooling-resume.service "$units/sleep.target.wants/uwu-cooling-resume.service"
+    install -Dm644 "$startdir/uwu-cooling@.service" "$pkgdir/usr/lib/systemd/system/uwu-cooling@.service"
+    install -Dm644 "$startdir/org.uwuos.cooling.policy" "$pkgdir/usr/share/polkit-1/actions/org.uwuos.cooling.policy"
+    install -Dm755 "$startdir/uwu-cooling-revoke" "$pkgdir/usr/lib/systemd/system-sleep/uwu-cooling-revoke"
+    install -Dm644 "$startdir/org.uwuos.power.policy" "$pkgdir/usr/share/polkit-1/actions/org.uwuos.power.policy"
+    install -Dm644 "$startdir/uwu-cooling.hook" "$pkgdir/usr/share/libalpm/hooks/uwu-cooling.hook"
+    install -Dm644 -t "$pkgdir/usr/share/uwu-os/Design/Packages" "$project"/Design/Packages/*.uwutheme
+    install -d "$pkgdir/usr/share/icons"
+    cp -R "$project"/Design/Icons/* "$pkgdir/usr/share/icons/"
+    cp -R "$project/Design/PinkPie/Icons" "$pkgdir/usr/share/icons/PinkPie"
+    local theme="$project/Design/PinkPie"
+    install -d "$pkgdir/usr/share/uwu-os/Design/PinkPie"
+    cp -R "$theme"/{Icons,OSD,Themes,WallPaper,cursors,*.json,*.css,*.svg,*.ui} \
+        "$pkgdir/usr/share/uwu-os/Design/PinkPie/"
+    install -Dm755 "$startdir/libuwu-gtk-theme.so" "$pkgdir/usr/lib/uwu-os/libuwu-gtk-theme.so"
+    install -Dm755 "$srcdir/uwu-sudo-askpass" "$pkgdir/usr/lib/uwu-os/uwu-sudo-askpass"
+    install -Dm755 "$srcdir/uwu-polkit-agent" "$pkgdir/usr/lib/uwu-os/uwu-polkit-agent"
+    install -Dm755 "$srcdir/uwu-lock-auth" "$pkgdir/usr/lib/uwu-os/uwu-lock-auth"
+    install -Dm644 "$project/apps/session-lock/uwu-session-lock.pam" "$pkgdir/usr/lib/pam.d/uwu-session-lock"
+    install -Dm755 "$project/apps/sudo-askpass/sudo" "$pkgdir/usr/lib/uwu-os/bin/sudo"
+    install -Dm755 "$startdir/screenfetch" "$pkgdir/usr/lib/uwu-os/bin/screenfetch"
+    install -Dm755 "$startdir/uwu-os-session" "$pkgdir/usr/bin/uwu-os-session"
+    install -Dm644 "$startdir/60-uwu-long-sleep.conf" "$pkgdir/usr/share/uwu-os/60-uwu-long-sleep.conf"
+    install -Dm644 "$startdir/60-uwu-lid.conf" "$pkgdir/usr/share/uwu-os/60-uwu-lid.conf"
+    install -Dm755 "$startdir/uwu-sleep-profile" "$pkgdir/usr/lib/uwu-os/uwu-sleep-profile"
+    install -Dm644 "$startdir/20-uwu-sleep-profile.conf" "$pkgdir/usr/lib/systemd/system/systemd-suspend.service.d/20-uwu-sleep-profile.conf"
+    install -Dm644 "$startdir/20-uwu-sleep-profile.conf" "$pkgdir/usr/lib/systemd/system/systemd-suspend-then-hibernate.service.d/20-uwu-sleep-profile.conf"
+    install -Dm644 "$startdir/uwu.portal" "$pkgdir/usr/share/xdg-desktop-portal/portals/uwu.portal"
+    install -Dm644 "$startdir/uwu-portals.conf" "$pkgdir/usr/share/xdg-desktop-portal/uwu-portals.conf"
+    install -Dm644 "$startdir/org.freedesktop.impl.portal.desktop.uwu.service" "$pkgdir/usr/share/dbus-1/services/org.freedesktop.impl.portal.desktop.uwu.service"
+    install -Dm644 "$startdir/uwu-os.desktop" "$pkgdir/usr/share/wayland-sessions/uwu-os.desktop"
+    install -Dm644 "$project/apps/screenshot/org.uwuos.Screenshot.desktop" "$pkgdir/usr/share/applications/org.uwuos.Screenshot.desktop"
+    install -Dm644 "$project/apps/screenshot/icons/camera.svg" \
+        "$pkgdir/usr/share/icons/hicolor/scalable/apps/org.uwuos.Screenshot.svg"
+    install -d "$pkgdir/usr/bin"
+    ln -s ../lib/uwu-os/uwu-screenshot "$pkgdir/usr/bin/uwu-screenshot"
+    ln -s ../lib/uwu-os/uwu-terminal "$pkgdir/usr/bin/uwu-terminal"
+    install -Dm755 "$srcdir/libuwu-viewer-mesh.so" "$pkgdir/usr/lib/uwu-os/libuwu-viewer-mesh.so"
+    ln -s ../lib/uwu-os/uwu-viewer "$pkgdir/usr/bin/uwu-viewer"
+    install -Dm644 "$project/apps/viewer/org.uwuos.Viewer.desktop" "$pkgdir/usr/share/applications/org.uwuos.Viewer.desktop"
+    install -Dm644 "$project/apps/viewer/org.uwuos.Viewer.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/org.uwuos.Viewer.svg"
+    install -Dm644 "$project/apps/viewer/org.uwuos.Viewer.xml" "$pkgdir/usr/share/mime/packages/org.uwuos.Viewer.xml"
+    # Desktop defaults have lower priority than the user's mimeapps.list.
+    awk -F= 'BEGIN { print "[Default Applications]" }
+        /^MimeType=/ {
+            id = FILENAME
+            sub(/^.*\//, "", id)
+            count = split($2, types, ";")
+            for (i = 1; i <= count; i++)
+                if (types[i] != "") print types[i] "=" id ";"
+        }' "$project/apps/viewer/org.uwuos.Viewer.desktop" > "$pkgdir/usr/share/applications/uwu-mimeapps.list"
+    install -Dm644 "$project/apps/terminal/org.uwuos.Terminal.desktop" "$pkgdir/usr/share/applications/org.uwuos.Terminal.desktop"
+    install -Dm644 "$project/apps/system-monitor/org.uwuos.SystemMonitor.desktop" "$pkgdir/usr/share/applications/org.uwuos.SystemMonitor.desktop"
+    install -Dm644 "$startdir/uwu-xdg-terminals.list" "$pkgdir/usr/share/xdg-terminal-exec/uwu-xdg-terminals.list"
+}

@@ -1,0 +1,43 @@
+[package]
+name = "uwu-session"
+version = "0.1.0"
+edition = "2024"
+default-run = "uwu-session"
+
+[workspace]
+members = ["apps/power", "apps/cooling", "crates/autostart", "crates/gtk-chrome", "apps/system-monitor", "apps/viewer", "crates/gtk-shortcuts", "apps/files", "apps/terminal", "apps/settings", "apps/screenshot", "crates/icons", "crates/preferences", "crates/file-names", "crates/file-operations", "crates/network", "crates/volumes", "crates/session-lock"]
+default-members = ["apps/power", "apps/system-monitor", "apps/viewer", ".", "apps/files", "apps/terminal", "apps/settings", "apps/screenshot"]
+resolver = "3"
+
+[dependencies]
+uwu-autostart = { path = "crates/autostart" }
+uwu-cooling = { path = "apps/cooling" }
+xcursor = "0.3.11"
+cursor-icon = "1"
+uwu-screenshot = { path = "apps/screenshot" }
+uwu-file-names = { path = "crates/file-names" }
+uwu-icons = { path = "crates/icons" }
+uwu-preferences = { path = "crates/preferences" }
+uwu-network = { path = "crates/network" }
+uwu-volumes = { path = "crates/volumes" }
+uwu-session-lock = { path = "crates/session-lock" }
+smithay = { version = "0.7.0", default-features = false, features = ["backend_winit", "backend_drm", "backend_gbm", "backend_libinput", "backend_session_libseat", "backend_udev", "desktop", "wayland_frontend", "xwayland"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+winit_crate = { package = "winit", version = "0.30", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tracing = "0.1"
+resvg = { version = "0.45", default-features = false, features = ["text", "system-fonts"] }
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+notify = "8"
+rustix = { version = "1", features = ["event", "fs", "process", "time", "mm", "pipe"] }
+zbus = "5"
+async-channel = "2"
+futures-lite = "2"
+gio = "0.18.4"
+tempfile = "3"
+pango = "0.18.3"
+cairo-rs = "0.18.5"
+pangocairo = "0.18.0"
+unicode-segmentation = "1.13.3"

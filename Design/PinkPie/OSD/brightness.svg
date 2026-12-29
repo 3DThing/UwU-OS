@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+<g color="#973b68" stroke="currentColor" stroke-width="9" stroke-linecap="round" fill="none">
+<path transform="rotate(0 80 80)" d="M80 17V29"/>
+<path transform="rotate(30 80 80)" d="M80 17V29"/>
+<path transform="rotate(60 80 80)" d="M80 17V29"/>
+<path transform="rotate(90 80 80)" d="M80 17V29"/>
+<path transform="rotate(120 80 80)" d="M80 17V29"/>
+<path transform="rotate(150 80 80)" d="M80 17V29"/>
+<path transform="rotate(180 80 80)" d="M80 17V29"/>
+<path transform="rotate(210 80 80)" d="M80 17V29"/>
+<path transform="rotate(240 80 80)" d="M80 17V29"/>
+<path transform="rotate(270 80 80)" d="M80 17V29"/>
+<path transform="rotate(300 80 80)" d="M80 17V29"/>
+<path transform="rotate(330 80 80)" d="M80 17V29"/>
+<clipPath id="a012"><circle cx="80" cy="80" r="36"/></clipPath>
+<circle cx="80" cy="80" r="36" fill="currentColor" fill-opacity=".16"/>
+<rect clip-path="url(#a012)" x="44" y="68" width="72" height="48" fill="currentColor" stroke="none"/></g>
+</svg>

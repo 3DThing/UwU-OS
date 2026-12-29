@@ -1,0 +1,76 @@
+.shortcut-panel, .shortcut-panel viewport, .shortcut-panel scrolledwindow {
+    background: transparent;
+    border: none;
+    color: INK;
+}
+.shortcut-panel label { color: inherit; }
+.shortcut-panel .hint { color: mix(INK, SURFACE, 0.18); font-size: 95%; }
+.shortcut-panel .heading { font-size: 108%; font-weight: bold; margin: 0 4px 2px; }
+.shortcut-panel .shortcut-row {
+    background: mix(SURFACE, ACCENT, 0.105);
+    border-radius: 17px;
+    padding: 8px 10px 8px 16px;
+    min-height: 38px;
+}
+.shortcut-panel button, .shortcut-panel entry {
+    background: mix(SURFACE, ACCENT, 0.12);
+    color: INK;
+    border: 1px solid transparent;
+    border-radius: 13px;
+    padding: 5px 10px;
+    min-height: 24px;
+    min-width: 16px;
+    box-shadow: none;
+    text-shadow: none;
+}
+.shortcut-panel entry placeholder { color: mix(INK, SURFACE, 0.2); }
+.shortcut-panel entry { padding: 7px 14px; }
+.shortcut-panel button.binding {
+    background: SURFACE;
+    border-color: mix(SURFACE, ACCENT, 0.38);
+    font-weight: bold;
+    min-width: 128px;
+    box-shadow: 0 2px 0 alpha(INK, 0.09);
+}
+.shortcut-panel button.utility { padding: 5px 8px; min-width: 18px; font-size: 110%; font-weight: bold; }
+.shortcut-panel button:hover { background: mix(SURFACE, ACCENT, 0.23); }
+.shortcut-panel button:focus, .shortcut-panel entry:focus { border-color: ACCENT; }
+.shortcut-panel button.suggested-action, .shortcut-panel button:active {
+    background: ACCENT;
+    color: CONTRAST;
+    box-shadow: none;
+}
+.cooling .shortcut-row { padding: 14px; }
+.cooling .telemetry { font-size: 94%; font-weight: bold; margin: 0 4px 4px; }
+.cooling button { padding: 5px 7px; transition: none; }
+.cooling button.chosen { background: ACCENT; color: CONTRAST; }
+.cooling button:focus { border-color: INK; }
+.cooling .chart { color: INK; }
+.cooling .chart:selected { color: mix(ACCENT, INK, 0.26); }
+.power button.mode { padding: 11px 15px; border-radius: 17px; }
+.power button.mode.chosen { background: mix(SURFACE, ACCENT, 0.21); border-color: ACCENT; }
+.power button.mode:focus { outline: 2px solid INK; outline-offset: -4px; }
+.power button.mode:active { color: INK; background: mix(SURFACE, ACCENT, 0.3); }
+.power .mark { font-weight: bold; font-size: 130%; min-width: 20px; }
+.power .heading { margin: 0; }
+
+.uwu-sheet, .uwu-sheet viewport, .uwu-sheet list, .uwu-sheet scrolledwindow {
+    background: SURFACE;
+    color: INK;
+}
+.uwu-sheet label, .shortcut-panel button label { color: inherit; text-shadow: none; }
+.uwu-sheet button, .uwu-sheet entry, .uwu-sheet row, .shortcut-panel spinbutton,
+.shortcut-panel spinbutton entry, .shortcut-panel spinbutton button {
+    background: mix(SURFACE, ACCENT, 0.10);
+    color: INK;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    padding: 6px 10px;
+    text-shadow: none;
+    box-shadow: none;
+}
+.uwu-sheet button:hover, .uwu-sheet row:hover { background: mix(SURFACE, ACCENT, 0.21); }
+.uwu-sheet button:focus, .uwu-sheet entry:focus { border-color: ACCENT; }
+.uwu-sheet row:selected, .uwu-sheet .suggested-action { background: ACCENT; color: CONTRAST; }
+.uwu-sheet .heading { font-size: 112%; font-weight: bold; }
+.uwu-sheet button:disabled, .shortcut-panel button:disabled { color: mix(INK, SURFACE, 0.42); }

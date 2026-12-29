@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Системный монитор
+Comment=Диспетчер задач UwU OS
+Exec=/usr/lib/uwu-os/uwu-system-monitor
+Icon=utilities-system-monitor
+Categories=System;Monitor;
+Keywords=процессы;задачи;monitor;

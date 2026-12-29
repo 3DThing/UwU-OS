@@ -1,0 +1,25 @@
+[package]
+name = "uwu-settings"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+uwu-cooling = { path = "../cooling" }
+sha2 = "0.10"
+roxmltree = "0.20"
+image = { version = "0.25", default-features = false, features = ["png"] }
+fontdb = "0.23"
+cairo-rs = { version = "0.18.5", features = ["png"] }
+gtk = "0.18.2"
+uwu-preferences = { path = "../../crates/preferences" }
+uwu-network = { path = "../../crates/network" }
+gio = "0.18.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["raw_value"] }
+tempfile = "3"
+uwu-gtk-shortcuts = { path = "../../crates/gtk-shortcuts" }
+
+[dependencies.zip]
+version = "0.6.6"
+default-features = false
+features = ["deflate"]

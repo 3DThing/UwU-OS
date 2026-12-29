@@ -1,0 +1,4 @@
+#%PAM-1.0
+# Arch Linux password and account policy. Never use pam_permit here.
+auth      include   system-auth
+account   include   system-auth

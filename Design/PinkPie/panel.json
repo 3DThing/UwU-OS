@@ -1,0 +1,19 @@
+{
+  "height": 34,
+  "radius": 17,
+  "top": 10,
+  "margin": 12,
+  "button_width": 130,
+  "tray_width": 290,
+  "font_size": 13,
+  "font_family": "Noto Sans, sans-serif",
+  "logo_x": 7,
+  "logo_size": 24,
+  "label_x": 37,
+  "layout_x": 12,
+  "wifi_x": 47,
+  "bluetooth_x": 77,
+  "sound_x": 102,
+  "battery_x": 132,
+  "clock_margin": 10
+}

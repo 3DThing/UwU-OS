@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Меню приложений</title>
+  <rect x="4" y="4" width="40" height="40" rx="8" fill="#315a81"/>
+  <rect x="6.5" y="6.5" width="35" height="35" rx="5.5" fill="#97d3f1"/>
+  <g fill="#315a81">
+    <rect x="12" y="12" width="10" height="10" rx="2.5"/>
+    <rect x="26" y="12" width="10" height="10" rx="2.5"/>
+    <rect x="12" y="26" width="10" height="10" rx="2.5"/>
+    <rect x="26" y="26" width="10" height="10" rx="2.5" fill="#e5f6ff"/>
+  </g>
+</svg>

@@ -1,0 +1,1592 @@
+[
+  {
+    "symbol": "Super_L",
+    "command": "menu",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "m",
+    "command": "minimize",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "Up",
+    "command": "maximize",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "F11",
+    "command": "fullscreen",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "F2",
+    "command": "tray",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "XF86AudioLowerVolume",
+    "command": "volume_down",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86AudioRaiseVolume",
+    "command": "volume_up",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86AudioMute",
+    "command": "mute",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86AudioMicMute",
+    "command": "microphone_mute",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86MonBrightnessDown",
+    "command": "brightness_down",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86MonBrightnessUp",
+    "command": "brightness_up",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86KbdBrightnessDown",
+    "command": "keyboard_brightness_down",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86KbdBrightnessUp",
+    "command": "keyboard_brightness_up",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86AudioPlay",
+    "command": "play_pause",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86AudioPause",
+    "command": "pause",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86AudioStop",
+    "command": "stop",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86AudioNext",
+    "command": "next",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86AudioPrev",
+    "command": "previous",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "F2",
+    "command": "rename",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Delete",
+    "command": "trash",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Return",
+    "command": "properties",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "c",
+    "command": "copy",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "x",
+    "command": "cut",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "v",
+    "command": "paste",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "a",
+    "command": "select_all",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Menu",
+    "command": "context_menu",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "F10",
+    "command": "context_menu",
+    "modifiers": {
+      "shift": true,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "l",
+    "command": "location",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "f",
+    "command": "search",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "h",
+    "command": "toggle_hidden",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "F5",
+    "command": "reload",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Left",
+    "command": "back",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Right",
+    "command": "forward",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Up",
+    "command": "up",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "t",
+    "command": "terminal_new_tab",
+    "modifiers": {
+      "shift": true,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "w",
+    "command": "terminal_close_tab",
+    "modifiers": {
+      "shift": true,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "c",
+    "command": "terminal_copy",
+    "modifiers": {
+      "shift": true,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Insert",
+    "command": "terminal_copy",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "v",
+    "command": "terminal_paste",
+    "modifiers": {
+      "shift": true,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Insert",
+    "command": "terminal_paste",
+    "modifiers": {
+      "shift": true,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Print",
+    "command": "capture",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "a",
+    "command": "catalog",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "s",
+    "command": "find_apps",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "e",
+    "command": "open_files",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "i",
+    "command": "open_settings",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "d",
+    "command": "show_desktop",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "l",
+    "command": "lock",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "k",
+    "command": "devices",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "space",
+    "command": "previous_layout",
+    "modifiers": {
+      "shift": true,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "t",
+    "command": "open_terminal",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": true,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Delete",
+    "command": "session_menu",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": true,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Tab",
+    "command": "next_window",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Tab",
+    "command": "previous_window",
+    "modifiers": {
+      "shift": true,
+      "ctrl": false,
+      "alt": true,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "F4",
+    "command": "close_window",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Down",
+    "command": "restore_window",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "Home",
+    "command": "hide_others",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "b",
+    "command": "browser",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "XF86Calculator",
+    "command": "calculator",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86Mail",
+    "command": "mail",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "n",
+    "command": "terminal_window",
+    "modifiers": {
+      "shift": true,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "q",
+    "command": "terminal_quit",
+    "modifiers": {
+      "shift": true,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "comma",
+    "command": "terminal_settings",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "1",
+    "command": "dock1",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "1",
+    "command": "launch1",
+    "modifiers": {
+      "shift": true,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "2",
+    "command": "dock2",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "2",
+    "command": "launch2",
+    "modifiers": {
+      "shift": true,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "3",
+    "command": "dock3",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "3",
+    "command": "launch3",
+    "modifiers": {
+      "shift": true,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "4",
+    "command": "dock4",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "4",
+    "command": "launch4",
+    "modifiers": {
+      "shift": true,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "5",
+    "command": "dock5",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "5",
+    "command": "launch5",
+    "modifiers": {
+      "shift": true,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "6",
+    "command": "dock6",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "6",
+    "command": "launch6",
+    "modifiers": {
+      "shift": true,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "7",
+    "command": "dock7",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "7",
+    "command": "launch7",
+    "modifiers": {
+      "shift": true,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "8",
+    "command": "dock8",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "8",
+    "command": "launch8",
+    "modifiers": {
+      "shift": true,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "9",
+    "command": "dock9",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "9",
+    "command": "launch9",
+    "modifiers": {
+      "shift": true,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "F1",
+    "command": "brightness_down",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "F2",
+    "command": "brightness_up",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "F3",
+    "command": "mute",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "F4",
+    "command": "volume_down",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "F5",
+    "command": "volume_up",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "F6",
+    "command": "previous",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "F7",
+    "command": "play_pause",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "F8",
+    "command": "next",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "F9",
+    "command": "microphone_mute",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "XF86WWW",
+    "command": "browser",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86Search",
+    "command": "find_apps",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86PowerOff",
+    "command": "session_menu",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "F3",
+    "command": "search",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "KP_5",
+    "command": "maximize",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "Home",
+    "command": "file_home",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "n",
+    "command": "file_new_folder",
+    "modifiers": {
+      "shift": true,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "1",
+    "command": "file_grid",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "2",
+    "command": "file_list",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "c",
+    "command": "file_copy_path",
+    "modifiers": {
+      "shift": true,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Left",
+    "command": "tile_left",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "Right",
+    "command": "tile_right",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "KP_4",
+    "command": "tile_left",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "KP_6",
+    "command": "tile_right",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "KP_8",
+    "command": "tile_top",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "KP_2",
+    "command": "tile_bottom",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "KP_7",
+    "command": "tile_top_left",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "KP_9",
+    "command": "tile_top_right",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "KP_1",
+    "command": "tile_bottom_left",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "KP_3",
+    "command": "tile_bottom_right",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "Left",
+    "command": "monitor_left",
+    "modifiers": {
+      "shift": true,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "Right",
+    "command": "monitor_right",
+    "modifiers": {
+      "shift": true,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "n",
+    "command": "do_not_disturb",
+    "modifiers": {
+      "shift": true,
+      "ctrl": false,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "k",
+    "command": "terminal_clear",
+    "modifiers": {
+      "shift": true,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "r",
+    "command": "terminal_reset",
+    "modifiers": {
+      "shift": true,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "i",
+    "command": "file_invert",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "space",
+    "command": "window_menu",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86Sleep",
+    "command": "sleep",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Escape",
+    "command": "system_monitor",
+    "modifiers": {
+      "shift": true,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Left",
+    "command": "workspace_prev",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "Right",
+    "command": "workspace_next",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "Left",
+    "command": "workspace_move_prev",
+    "modifiers": {
+      "shift": true,
+      "ctrl": true,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "Right",
+    "command": "workspace_move_next",
+    "modifiers": {
+      "shift": true,
+      "ctrl": true,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "d",
+    "command": "workspace_new",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "F4",
+    "command": "workspace_close",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "1",
+    "command": "workspace1",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "2",
+    "command": "workspace2",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "3",
+    "command": "workspace3",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "4",
+    "command": "workspace4",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "5",
+    "command": "workspace5",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "6",
+    "command": "workspace6",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "7",
+    "command": "workspace7",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "8",
+    "command": "workspace8",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "9",
+    "command": "workspace9",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "F7",
+    "command": "move_window",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "F8",
+    "command": "resize_window",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "1",
+    "command": "shot_screen",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "2",
+    "command": "shot_window",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "3",
+    "command": "shot_region",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "4",
+    "command": "shot_video",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "r",
+    "command": "shot_record",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": true,
+      "logo": true
+    }
+  },
+  {
+    "symbol": "XF86WLAN",
+    "command": "wifi",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86Bluetooth",
+    "command": "bluetooth",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86TouchpadToggle",
+    "command": "touchpad",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "XF86KbdLightOnOff",
+    "command": "keyboard_light",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Tab",
+    "command": "terminal_next",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Page_Down",
+    "command": "terminal_next",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Tab",
+    "command": "terminal_previous",
+    "modifiers": {
+      "shift": true,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Page_Up",
+    "command": "terminal_previous",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "e",
+    "command": "image_edit",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "s",
+    "command": "image_save",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "0",
+    "command": "image_fit",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "1",
+    "command": "image_actual",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "equal",
+    "command": "image_in",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "minus",
+    "command": "image_out",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "i",
+    "command": "image_info",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "Escape",
+    "command": "image_cancel",
+    "modifiers": {
+      "shift": false,
+      "ctrl": false,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "z",
+    "command": "image_undo",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "y",
+    "command": "image_redo",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  },
+  {
+    "symbol": "w",
+    "command": "image_close",
+    "modifiers": {
+      "shift": false,
+      "ctrl": true,
+      "alt": false,
+      "logo": false
+    }
+  }
+]

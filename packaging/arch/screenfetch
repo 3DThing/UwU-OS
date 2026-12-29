@@ -1,0 +1,80 @@
+#!/bin/bash
+# screenFetch sources its -a argument inside asciiText(). Pair two pixel
+# rows per terminal row, keeping the terminal background outside the heart.
+if [[ ${BASH_SOURCE[0]} != "$0" ]]; then
+    # Pixel version of Design/PinkPie/Icons/uwu-os.svg
+    local -a pixels=(
+        .....DDDDDD........DDDDDD.....
+        ....DDPPPPDDD....DDDPPPPDD....
+        ...DDPPPPPPPDD..DDPPPPPPPDD...
+        ..DDPPPPPPPPPDDDDPPPPPPPPPDD..
+        .DDPPPPPPPPPPPDDPPPPPPPPPPPDD.
+        .DPPPPPPPPPPPPPPPPPPPPPPPPPPD.
+        .DPPPPPPPPPWWWWPPPPPPPPPPPPPD.
+        DPPPPPPPPPWWWWWWPPPPPPPPPPPPPD
+        DPPPPPPPPWWWRRWWWWWPPPPPPPPPPD
+        DPPPPPPPWWWRRRWWRWWWPPPPPPPPPD
+        DDPPPPPWWWWRRWWRRRWWPPPPPPPPDD
+        .DPPPPWWWWWWWWWRRWWWWWWPPPPPD.
+        .DPPPWWWWWWWWWWWWWWRWWWPPPPPD.
+        .DDPWWWWWWRRRWWWWWRRRWWPPPPDD.
+        ..DWWWWWWRRRRRRRWWRRWWPPPPPD..
+        ..DDWWWWWRRRRRRRRWWWWWWWPPDD..
+        ...DWWWWWRRRRRRRRWWWRRWWWPD...
+        ...DDWWWWWRRRRRRRWWRRRWWWDD...
+        ....DDWWWWWRRRRRRRWRRWWWDD....
+        .....DDWWWWWRRRRRRWWWWWDD.....
+        ......DDWWWWWRRRRWWWWWDD......
+        .......DDWWWWWWWWWWWWDD.......
+        ........DDWWWWWWWWWWDD........
+        .........DDWWWWWWWWDD.........
+        ..........DDWWWWWWDD..........
+        ...........DDWWWWDD...........
+        ............DDWWDD............
+        ..............DD..............
+    )
+    local -A rgb=([D]='129;55;71' [P]='241;151;171' [W]='255;241;229' [R]='168;63;85')
+    local x y top bottom line
+    startline=0
+    logowidth=33
+    fulloutput=()
+    for ((y=0; y<${#pixels[@]}; y+=2)); do
+        line=' '
+        for ((x=0; x<30; x++)); do
+            top=${pixels[y]:x:1}
+            bottom=${pixels[y+1]:x:1}
+            # The upstream -t parser cannot measure truecolor escapes.
+            if [[ $no_color == 1 || $truncateSet == Yes ]]; then
+                case $top in
+                    .) line+=' ' ;; D) line+='#' ;; P) line+='.' ;;
+                    R) line+='@' ;; W) line+=' ' ;;
+                esac
+                continue
+            fi
+            case $top$bottom in
+                ..) line+=' ' ;;
+                .?) line+="\e[38;2;${rgb[$bottom]}m▄" ;;
+                ?.) line+="\e[38;2;${rgb[$top]}m▀" ;;
+                *)  line+="\e[38;2;${rgb[$top]};48;2;${rgb[$bottom]}m▀\e[0m" ;;
+            esac
+        done
+        fulloutput+=("$line$c0  %s")
+    done
+    return 0
+fi
+
+# Keep native distro detection for package counts. screenFetch lowercases
+# unknown names with -D, so change only its human-readable OS line.
+set -o pipefail
+custom_logo=
+for arg in "$@"; do
+    case "$arg" in
+        -D*|-o*|-h|--help|-V) exec /usr/bin/screenfetch "$@" ;;
+        -A*|-a*) custom_logo=1 ;;
+    esac
+done
+if [[ -z ${custom_logo:-} ]]; then
+    set -- -a "$(realpath -- "$0")" "$@"
+fi
+WM='Paw Desktop' /usr/bin/screenfetch "$@" |
+    sed -E 's/( OS:(\x1b\[[0-9;]*m)* )[^\x1b]*/\1UwU OS/'
