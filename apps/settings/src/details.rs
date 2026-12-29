@@ -191,9 +191,10 @@ fn microphone(body: &gtk::Box) {
                     break;
                 }
                 heard = true;
-                let peak = bytes
-                    .chunks_exact(2)
-                    .map(|p| i16::from_le_bytes([p[0], p[1]]).unsigned_abs())
+                let (samples, _) = bytes.as_chunks::<2>();
+                let peak = samples
+                    .iter()
+                    .map(|&sample| i16::from_le_bytes(sample).unsigned_abs())
                     .max()
                     .unwrap_or_default();
                 level.set_fraction(f64::from(peak) / 32768.);
